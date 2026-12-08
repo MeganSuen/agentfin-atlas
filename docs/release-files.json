@@ -1,6 +1,6 @@
 {
   "schema": "agentfin.release-review.v1",
-  "stage": "PRIVATE_FACADE_DRAFT_AWAITING_SHOWCASE_MAP",
+  "stage": "REVIEWED_LOCAL_RELEASE_CANDIDATE",
   "paths": [
     {
       "path": ".env.example",
@@ -53,8 +53,8 @@
     },
     {
       "path": "assets/documentation-media.json",
-      "bytes": 3642,
-      "sha256": "7964fb7d9226d0d885958f8c5c0b28ae3fa4b02d3f93979bb64692c2e3389670",
+      "bytes": 3842,
+      "sha256": "0dd6937a7600aeee64dbe68ea4c0e6997b76558ae2f5f2ce7571d3093d8cd394",
       "mode": "100644",
       "decision": "展示资产路径、媒体类型、字节数、SHA-256"
     },
@@ -130,8 +130,8 @@
     },
     {
       "path": "docs/LICENSING.md",
-      "bytes": 1802,
-      "sha256": "439b8f50f80985e7154c8035717bc6fc2c3e1658883504613aaa6e021ae3296f",
+      "bytes": 2235,
+      "sha256": "28dfb2a228a93c5d293fd7e6bd9ae00ce1f3b57498b8548e42298136f96f8a20",
       "mode": "100644",
       "decision": "记录定稿文档与展示资产的权利范围"
     },
@@ -251,6 +251,13 @@
       "path": "docs/release-files.json",
       "mode": "100644",
       "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "docs/showcase/01-overview.png",
+      "bytes": 2035361,
+      "sha256": "f62b735a789970d02e64330766912b6fa09eae5961546d44f5412462f63f57a7",
+      "mode": "100644",
+      "decision": "原 V2 构图与业主原创授权地图的 README 首图。"
     },
     {
       "path": "docs/showcase/02-manufacturing-detail.png",
@@ -1108,8 +1115,10 @@
     {
       "id": "R-SHOWCASE-MAP",
       "asset": "docs/showcase/01-overview.png",
-      "status": "BLOCKED_PENDING_RIGHTS",
-      "evidence": "9C-1 独立 Private 预发行不上传总览首图。原 V2 首图仅在获准本机原样保全。正式发行前需单独核对这张首图的公开依据并完成入库。"
+      "status": "APPROVED_FOR_PUBLIC",
+      "evidence": "2026-12-08 业主提供原创中国地图并明确允许用于开源仓库 README 首图。本授权适用于此新合成总览 PNG。地图源图及透明工作图留本机，原 V2 含图首图未上传。",
+      "sha256": "f62b735a789970d02e64330766912b6fa09eae5961546d44f5412462f63f57a7",
+      "sourceAssetSHA256": "c4add33b700fc66f3e066e971ae73b83b99a3889b578ab27ae58ab6d9c33e90b"
     },
     {
       "id": "R-BRAND-REPO-ICON",

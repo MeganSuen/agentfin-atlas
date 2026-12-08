@@ -62,6 +62,12 @@
       "media_type": "image/svg+xml"
     },
     {
+      "path": "docs/showcase/01-overview.png",
+      "bytes": 2035361,
+      "sha256": "f62b735a789970d02e64330766912b6fa09eae5961546d44f5412462f63f57a7",
+      "media_type": "image/png"
+    },
+    {
       "path": "docs/showcase/02-manufacturing-detail.png",
       "sha256": "a0064c54e4c337968380874e6f2021376ab61fd5517b98e7b1ca71a2ad69f500",
       "bytes": 1017437,
