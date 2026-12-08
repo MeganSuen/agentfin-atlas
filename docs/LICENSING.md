@@ -7,3 +7,7 @@ The independent synthetic example records, reports, Atlas wordmark and original 
 ## Documentation and product showcase
 
 The documentation, original explanatory diagrams and reviewed synthetic showcase images are provided for display and redistribution with the Atlas project documentation. Keep the project attribution and separate asset notices. The showcase images use independent synthetic materials and Atlas artwork. The report delivery image uses an offline example QR code. This permission does not extend to the original province boundaries, private showcase files, external knowledge, third-party branding or trademark rights.
+
+## Repository brand artwork
+
+The project owner has authorized the [project icon](brand/agentfin-atlas-icon.png) and [social preview](brand/agentfin-atlas-social-preview.png) for public use and redistribution with AgentFin Atlas as project brand assets. Keep the project attribution and this notice. These two artwork files have separate terms from the Apache-2.0 code license. The authorization for these files is limited to the brand artwork.

@@ -1,4 +1,4 @@
-# AgentFin Atlas
+# <img src="docs/brand/agentfin-atlas-icon.png" alt="" width="40" height="40" /> AgentFin Atlas
 
 **Evidence-aware agent workflows for technology finance and client development.**
 

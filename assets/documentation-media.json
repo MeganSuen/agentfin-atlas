@@ -2,6 +2,18 @@
   "schema": "agentfin.documentation-media.v1",
   "assets": [
     {
+      "path": "docs/brand/agentfin-atlas-icon.png",
+      "bytes": 69488,
+      "sha256": "24a27b53c72f197682d19a7fbdd7661c6304c3603fa3fd765a505edd645bc825",
+      "media_type": "image/png"
+    },
+    {
+      "path": "docs/brand/agentfin-atlas-social-preview.png",
+      "bytes": 145034,
+      "sha256": "f65dd9be2b9362722fd161f94bc0396a72b32235d2160230a5626bc72521d520",
+      "media_type": "image/png"
+    },
+    {
       "path": "docs/diagrams/agent-workflow.svg",
       "sha256": "e7ae6f2b4921f708ccb220c3e49a17e3b74ffb6e41714827c27c7d3f247bf281",
       "bytes": 7522,

@@ -1,6 +1,6 @@
 {
   "schema": "agentfin.release-review.v1",
-  "stage": "PRIVATE_PRERELEASE_AWAITING_SHOWCASE_MAP",
+  "stage": "PRIVATE_FACADE_DRAFT_AWAITING_SHOWCASE_MAP",
   "paths": [
     {
       "path": ".env.example",
@@ -32,15 +32,15 @@
     },
     {
       "path": "README.md",
-      "bytes": 11168,
-      "sha256": "03042df6fc79e5d132294a8e37bd68c0015f57b32dad0ad9c4fc664949d0be95",
+      "bytes": 11247,
+      "sha256": "c000aba72ef882b61243ec13c73e4917daf1d4f1ef4f80cf12090339f4c7fc1e",
       "mode": "100644",
       "decision": "V2 定稿原字节；业主批准项目公开文档"
     },
     {
       "path": "README.zh-CN.md",
-      "bytes": 9602,
-      "sha256": "dbe03da6c3496d2b9bd7228b6385b75db9731af25266e6d19d72961dde93d459",
+      "bytes": 9681,
+      "sha256": "f6ecaf506bb79ea1d5779ea8dbcb78b38eb3f80db605cc10da38d02f352a9df9",
       "mode": "100644",
       "decision": "V2 定稿原字节；业主批准项目公开文档"
     },
@@ -53,8 +53,8 @@
     },
     {
       "path": "assets/documentation-media.json",
-      "bytes": 3225,
-      "sha256": "cb3a1cda886a2ce1f7781f31a8d373ac8b473ca8dbde7bee24e8998cf149dca4",
+      "bytes": 3642,
+      "sha256": "7964fb7d9226d0d885958f8c5c0b28ae3fa4b02d3f93979bb64692c2e3389670",
       "mode": "100644",
       "decision": "展示资产路径、媒体类型、字节数、SHA-256"
     },
@@ -130,8 +130,8 @@
     },
     {
       "path": "docs/LICENSING.md",
-      "bytes": 1357,
-      "sha256": "cf85b3cd29323139641399d1f758cb13ed93fc044dcad877c428d7c9a158afa5",
+      "bytes": 1802,
+      "sha256": "439b8f50f80985e7154c8035717bc6fc2c3e1658883504613aaa6e021ae3296f",
       "mode": "100644",
       "decision": "记录定稿文档与展示资产的权利范围"
     },
@@ -176,6 +176,20 @@
       "sha256": "6c69c98a0ebfc4ba37b05e53fd34234d4c9961bce41d3ecf74aa2c707d0b4e3e",
       "mode": "100644",
       "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "docs/brand/agentfin-atlas-icon.png",
+      "bytes": 69488,
+      "sha256": "24a27b53c72f197682d19a7fbdd7661c6304c3603fa3fd765a505edd645bc825",
+      "mode": "100644",
+      "decision": "业主授权公开的 GitHub 项目品牌 PNG，仅用于文档和门面。"
+    },
+    {
+      "path": "docs/brand/agentfin-atlas-social-preview.png",
+      "bytes": 145034,
+      "sha256": "f65dd9be2b9362722fd161f94bc0396a72b32235d2160230a5626bc72521d520",
+      "mode": "100644",
+      "decision": "业主授权公开的 GitHub 项目品牌 PNG，仅用于文档和门面。"
     },
     {
       "path": "docs/diagrams/agent-workflow.svg",
@@ -345,8 +359,8 @@
     },
     {
       "path": "scripts/check-public.mjs",
-      "bytes": 11243,
-      "sha256": "f98dd05c8aba4b397b0fb5e1c3e89ab52177908b075c78ce77ba4e494ccbe3f7",
+      "bytes": 11294,
+      "sha256": "155f7033e4a3a08277ee2111dcbff9091a2b9b0967482e58378ec339e2d888b0",
       "mode": "100644",
       "decision": "文档媒体精确路径及字节校验；保留来源与成品扫描"
     },
@@ -1096,6 +1110,20 @@
       "asset": "docs/showcase/01-overview.png",
       "status": "BLOCKED_PENDING_RIGHTS",
       "evidence": "9C-1 独立 Private 预发行不上传总览首图。原 V2 首图仅在获准本机原样保全。正式发行前需单独核对这张首图的公开依据并完成入库。"
+    },
+    {
+      "id": "R-BRAND-REPO-ICON",
+      "asset": "docs/brand/agentfin-atlas-icon.png",
+      "sha256": "24a27b53c72f197682d19a7fbdd7661c6304c3603fa3fd765a505edd645bc825",
+      "status": "APPROVED_FOR_PUBLIC",
+      "evidence": "2026-12-08 业主明确授权附件原字节 PNG 作为 AgentFin Atlas 项目公开品牌素材。"
+    },
+    {
+      "id": "R-BRAND-SOCIAL-PREVIEW",
+      "asset": "docs/brand/agentfin-atlas-social-preview.png",
+      "sha256": "f65dd9be2b9362722fd161f94bc0396a72b32235d2160230a5626bc72521d520",
+      "status": "APPROVED_FOR_PUBLIC",
+      "evidence": "2026-12-08 业主明确授权附件原字节 PNG 作为 AgentFin Atlas 项目公开品牌素材。"
     }
   ],
   "artifacts": {

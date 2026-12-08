@@ -33,7 +33,7 @@ function geometryIn(text){
 const docMediaRegistry = 'assets/documentation-media.json';
 function readDocumentationMedia(root) {
   const registry = JSON.parse(fs.readFileSync(path.join(root, docMediaRegistry), 'utf8'));
-  const permitted = /^docs\/(?:showcase\/(?:01-overview|(?:0[2-5]|0[89]|10)-[a-z0-9-]+)\.png|diagrams\/[a-z0-9-]+(?:\.zh-CN)?\.svg)$/;
+  const permitted = /^docs\/(?:showcase\/(?:01-overview|(?:0[2-5]|0[89]|10)-[a-z0-9-]+)\.png|diagrams\/[a-z0-9-]+(?:\.zh-CN)?\.svg|brand\/agentfin-atlas-(?:icon|social-preview)\.png)$/;
   if (registry.schema !== 'agentfin.documentation-media.v1' || !Array.isArray(registry.assets)) {
     throw new Error('Invalid documentation media registry');
   }

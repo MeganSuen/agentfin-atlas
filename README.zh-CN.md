@@ -1,4 +1,4 @@
-# AgentFin Atlas
+# <img src="docs/brand/agentfin-atlas-icon.png" alt="" width="40" height="40" /> AgentFin Atlas
 
 **科创金融 · 智能体产业星图**
 
