@@ -1,0 +1,3547 @@
+{
+  "schema": "agentfin.atlas.store.v0.1",
+  "package_id": "agentfin-atlas-demo",
+  "version": "0.1.0",
+  "data_version": "atlas-composed-demo.1",
+  "build_scope": "synthetic_demo",
+  "root": {
+    "id": "V3-MAP",
+    "kind": "root",
+    "name": "智能体产业星图",
+    "render_as_planet": false
+  },
+  "layers": [
+    {
+      "id": "support",
+      "name": "支撑层",
+      "ppt_number": "01",
+      "color": "#B8C1CC",
+      "highlight": "#E2E6EC",
+      "text_color": "#071526"
+    },
+    {
+      "id": "foundation",
+      "name": "基础层",
+      "ppt_number": "02",
+      "color": "#94A9C2",
+      "highlight": "#D0DCEC",
+      "text_color": "#071526"
+    },
+    {
+      "id": "development",
+      "name": "开发层",
+      "ppt_number": "03",
+      "color": "#6B8FB8",
+      "highlight": "#B4CCEA",
+      "text_color": "#071526"
+    },
+    {
+      "id": "operation",
+      "name": "经营层",
+      "ppt_number": "05",
+      "color": "#456EA8",
+      "highlight": "#96BAEE",
+      "text_color": "#F4F8FF"
+    },
+    {
+      "id": "application",
+      "name": "应用层",
+      "ppt_number": "04",
+      "color": "#234B8E",
+      "highlight": "#83ADF2",
+      "text_color": "#F4F8FF"
+    }
+  ],
+  "classifications": {
+    "POLICY-CONSUMPTION": {
+      "id": "POLICY-CONSUMPTION",
+      "kind": "classification",
+      "name": "提振消费",
+      "classification_kind": "policy_direction",
+      "layer_id": "application",
+      "parent_id": "V3-APPLICATION",
+      "sort": 48,
+      "icon": "shop"
+    },
+    "POLICY-GOVERNANCE": {
+      "id": "POLICY-GOVERNANCE",
+      "kind": "classification",
+      "name": "社会治理",
+      "classification_kind": "policy_direction",
+      "layer_id": "application",
+      "parent_id": "V3-APPLICATION",
+      "sort": 57,
+      "icon": "building"
+    },
+    "POLICY-INDUSTRY": {
+      "id": "POLICY-INDUSTRY",
+      "kind": "classification",
+      "name": "产业发展",
+      "classification_kind": "policy_direction",
+      "layer_id": "application",
+      "parent_id": "V3-APPLICATION",
+      "sort": 42,
+      "icon": "industry"
+    },
+    "POLICY-LIVELIHOOD": {
+      "id": "POLICY-LIVELIHOOD",
+      "kind": "classification",
+      "name": "民生福祉",
+      "classification_kind": "policy_direction",
+      "layer_id": "application",
+      "parent_id": "V3-APPLICATION",
+      "sort": 52,
+      "icon": "people"
+    },
+    "POLICY-SCENE-AGRICULTURE": {
+      "id": "POLICY-SCENE-AGRICULTURE",
+      "kind": "classification",
+      "name": "农业生产",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-INDUSTRY",
+      "sort": 46,
+      "icon": "industry"
+    },
+    "POLICY-SCENE-BIDDING": {
+      "id": "POLICY-SCENE-BIDDING",
+      "kind": "classification",
+      "name": "招标投标",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-GOVERNANCE",
+      "sort": 62,
+      "icon": "building"
+    },
+    "POLICY-SCENE-CITY": {
+      "id": "POLICY-SCENE-CITY",
+      "kind": "classification",
+      "name": "城市治理",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-GOVERNANCE",
+      "sort": 61,
+      "icon": "building"
+    },
+    "POLICY-SCENE-COMMERCE": {
+      "id": "POLICY-SCENE-COMMERCE",
+      "kind": "classification",
+      "name": "商业服务",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-CONSUMPTION",
+      "sort": 51,
+      "icon": "shop"
+    },
+    "POLICY-SCENE-EDUCATION": {
+      "id": "POLICY-SCENE-EDUCATION",
+      "kind": "classification",
+      "name": "教育教学",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-LIVELIHOOD",
+      "sort": 53,
+      "icon": "education"
+    },
+    "POLICY-SCENE-ENERGY": {
+      "id": "POLICY-SCENE-ENERGY",
+      "kind": "classification",
+      "name": "能源资源",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-INDUSTRY",
+      "sort": 44,
+      "icon": "industry"
+    },
+    "POLICY-SCENE-FINANCE": {
+      "id": "POLICY-SCENE-FINANCE",
+      "kind": "classification",
+      "name": "金融服务",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-INDUSTRY",
+      "sort": 47,
+      "icon": "industry"
+    },
+    "POLICY-SCENE-GOVERNMENT": {
+      "id": "POLICY-SCENE-GOVERNMENT",
+      "kind": "classification",
+      "name": "政务服务",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-GOVERNANCE",
+      "sort": 58,
+      "icon": "building"
+    },
+    "POLICY-SCENE-HEALTH": {
+      "id": "POLICY-SCENE-HEALTH",
+      "kind": "classification",
+      "name": "医疗健康",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-LIVELIHOOD",
+      "sort": 54,
+      "icon": "people"
+    },
+    "POLICY-SCENE-HUMAN": {
+      "id": "POLICY-SCENE-HUMAN",
+      "kind": "classification",
+      "name": "人力资源",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-LIVELIHOOD",
+      "sort": 55,
+      "icon": "people"
+    },
+    "POLICY-SCENE-INFO": {
+      "id": "POLICY-SCENE-INFO",
+      "kind": "classification",
+      "name": "信息服务",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-LIVELIHOOD",
+      "sort": 56,
+      "icon": "people"
+    },
+    "POLICY-SCENE-JUSTICE": {
+      "id": "POLICY-SCENE-JUSTICE",
+      "kind": "classification",
+      "name": "司法服务",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-GOVERNANCE",
+      "sort": 59,
+      "icon": "building"
+    },
+    "POLICY-SCENE-MANUFACTURING": {
+      "id": "POLICY-SCENE-MANUFACTURING",
+      "kind": "classification",
+      "name": "智能制造",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-INDUSTRY",
+      "sort": 43,
+      "icon": "industry"
+    },
+    "POLICY-SCENE-RD": {
+      "id": "POLICY-SCENE-RD",
+      "kind": "classification",
+      "name": "研发辅助",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-SCIENCE",
+      "sort": 41,
+      "icon": "science"
+    },
+    "POLICY-SCENE-RESEARCH": {
+      "id": "POLICY-SCENE-RESEARCH",
+      "kind": "classification",
+      "name": "科研探索",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-SCIENCE",
+      "sort": 40,
+      "icon": "science"
+    },
+    "POLICY-SCENE-SAFETY": {
+      "id": "POLICY-SCENE-SAFETY",
+      "kind": "classification",
+      "name": "公共安全",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-GOVERNANCE",
+      "sort": 60,
+      "icon": "building"
+    },
+    "POLICY-SCENE-TERMINAL": {
+      "id": "POLICY-SCENE-TERMINAL",
+      "kind": "classification",
+      "name": "终端应用",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-CONSUMPTION",
+      "sort": 49,
+      "icon": "shop"
+    },
+    "POLICY-SCENE-TOURISM": {
+      "id": "POLICY-SCENE-TOURISM",
+      "kind": "classification",
+      "name": "文化旅游",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-CONSUMPTION",
+      "sort": 50,
+      "icon": "shop"
+    },
+    "POLICY-SCENE-TRANSPORT": {
+      "id": "POLICY-SCENE-TRANSPORT",
+      "kind": "classification",
+      "name": "交通运输",
+      "classification_kind": "policy_scene",
+      "layer_id": "application",
+      "parent_id": "POLICY-INDUSTRY",
+      "sort": 45,
+      "icon": "industry"
+    },
+    "POLICY-SCIENCE": {
+      "id": "POLICY-SCIENCE",
+      "kind": "classification",
+      "name": "科学研究",
+      "classification_kind": "policy_direction",
+      "layer_id": "application",
+      "parent_id": "V3-APPLICATION",
+      "sort": 39,
+      "icon": "science"
+    },
+    "V3-APPLICATION": {
+      "id": "V3-APPLICATION",
+      "kind": "classification",
+      "name": "智能体应用",
+      "classification_kind": "application_root",
+      "layer_id": "application",
+      "parent_id": "V3-MAP",
+      "sort": 1,
+      "icon": "layers"
+    },
+    "V3-BANK": {
+      "id": "V3-BANK",
+      "kind": "classification",
+      "name": "资本与银行服务",
+      "classification_kind": "industry_category",
+      "layer_id": "support",
+      "parent_id": "V3-SUP-PRO",
+      "sort": 10,
+      "icon": "building"
+    },
+    "V3-BASE-COMPUTE": {
+      "id": "V3-BASE-COMPUTE",
+      "kind": "classification",
+      "name": "算力与云",
+      "classification_kind": "industry_category",
+      "layer_id": "foundation",
+      "parent_id": "V3-MAP",
+      "sort": 11,
+      "icon": "server"
+    },
+    "V3-BASE-DATA": {
+      "id": "V3-BASE-DATA",
+      "kind": "classification",
+      "name": "模型与数据",
+      "classification_kind": "industry_category",
+      "layer_id": "foundation",
+      "parent_id": "V3-MAP",
+      "sort": 14,
+      "icon": "cube"
+    },
+    "V3-CLOUD": {
+      "id": "V3-CLOUD",
+      "kind": "classification",
+      "name": "云与推理服务",
+      "classification_kind": "industry_category",
+      "layer_id": "foundation",
+      "parent_id": "V3-BASE-COMPUTE",
+      "sort": 13,
+      "icon": "cloud"
+    },
+    "V3-COLLAB": {
+      "id": "V3-COLLAB",
+      "kind": "classification",
+      "name": "专业协作",
+      "classification_kind": "industry_category",
+      "layer_id": "support",
+      "parent_id": "V3-SUP-PRO",
+      "sort": 8,
+      "icon": "people"
+    },
+    "V3-COMPUTE": {
+      "id": "V3-COMPUTE",
+      "kind": "classification",
+      "name": "算力与服务器",
+      "classification_kind": "industry_category",
+      "layer_id": "foundation",
+      "parent_id": "V3-BASE-COMPUTE",
+      "sort": 12,
+      "icon": "server"
+    },
+    "V3-CONTENT": {
+      "id": "V3-CONTENT",
+      "kind": "classification",
+      "name": "内容发行",
+      "classification_kind": "industry_category",
+      "layer_id": "operation",
+      "parent_id": "V3-OP-DELIVERY",
+      "sort": 35,
+      "icon": "play"
+    },
+    "V3-CONTEXT": {
+      "id": "V3-CONTEXT",
+      "kind": "classification",
+      "name": "上下文与记忆",
+      "classification_kind": "industry_category",
+      "layer_id": "development",
+      "parent_id": "V3-DEV-KNOW",
+      "sort": 23,
+      "icon": "database"
+    },
+    "V3-CORPUS": {
+      "id": "V3-CORPUS",
+      "kind": "classification",
+      "name": "行业语料",
+      "classification_kind": "industry_category",
+      "layer_id": "foundation",
+      "parent_id": "V3-BASE-DATA",
+      "sort": 17,
+      "icon": "book"
+    },
+    "V3-DATASET": {
+      "id": "V3-DATASET",
+      "kind": "classification",
+      "name": "知识与评测数据",
+      "classification_kind": "industry_category",
+      "layer_id": "foundation",
+      "parent_id": "V3-BASE-DATA",
+      "sort": 18,
+      "icon": "chart"
+    },
+    "V3-DEV-FRAME": {
+      "id": "V3-DEV-FRAME",
+      "kind": "classification",
+      "name": "框架与编排",
+      "classification_kind": "industry_category",
+      "layer_id": "development",
+      "parent_id": "V3-MAP",
+      "sort": 19,
+      "icon": "cube"
+    },
+    "V3-DEV-KNOW": {
+      "id": "V3-DEV-KNOW",
+      "kind": "classification",
+      "name": "知识与记忆",
+      "classification_kind": "industry_category",
+      "layer_id": "development",
+      "parent_id": "V3-MAP",
+      "sort": 22,
+      "icon": "database"
+    },
+    "V3-DEV-TOOLS": {
+      "id": "V3-DEV-TOOLS",
+      "kind": "classification",
+      "name": "工具与质量",
+      "classification_kind": "industry_category",
+      "layer_id": "development",
+      "parent_id": "V3-MAP",
+      "sort": 25,
+      "icon": "code"
+    },
+    "V3-DISTRIBUTION": {
+      "id": "V3-DISTRIBUTION",
+      "kind": "classification",
+      "name": "应用分发",
+      "classification_kind": "industry_category",
+      "layer_id": "operation",
+      "parent_id": "V3-OP-PRODUCT",
+      "sort": 32,
+      "icon": "box"
+    },
+    "V3-EVAL": {
+      "id": "V3-EVAL",
+      "kind": "classification",
+      "name": "Evals与Trace",
+      "classification_kind": "industry_category",
+      "layer_id": "development",
+      "parent_id": "V3-DEV-TOOLS",
+      "sort": 28,
+      "icon": "chart"
+    },
+    "V3-GOV": {
+      "id": "V3-GOV",
+      "kind": "classification",
+      "name": "社区与公共服务",
+      "classification_kind": "industry_category",
+      "layer_id": "support",
+      "parent_id": "V3-SUP-COMM",
+      "sort": 4,
+      "icon": "building"
+    },
+    "V3-HARNESS": {
+      "id": "V3-HARNESS",
+      "kind": "classification",
+      "name": "Agent Harness",
+      "classification_kind": "industry_category",
+      "layer_id": "development",
+      "parent_id": "V3-DEV-FRAME",
+      "sort": 20,
+      "icon": "cube"
+    },
+    "V3-LAW": {
+      "id": "V3-LAW",
+      "kind": "classification",
+      "name": "财税法务与知识产权",
+      "classification_kind": "industry_category",
+      "layer_id": "support",
+      "parent_id": "V3-SUP-PRO",
+      "sort": 9,
+      "icon": "shield"
+    },
+    "V3-LEARNING": {
+      "id": "V3-LEARNING",
+      "kind": "classification",
+      "name": "学情分析与学习安排",
+      "classification_kind": "business_category",
+      "layer_id": "application",
+      "parent_id": "POLICY-SCENE-EDUCATION",
+      "sort": 65,
+      "icon": "chart"
+    },
+    "V3-LESSON": {
+      "id": "V3-LESSON",
+      "kind": "classification",
+      "name": "备课辅助",
+      "classification_kind": "business_category",
+      "layer_id": "application",
+      "parent_id": "POLICY-SCENE-EDUCATION",
+      "sort": 64,
+      "icon": "book"
+    },
+    "V3-MCP": {
+      "id": "V3-MCP",
+      "kind": "classification",
+      "name": "MCP与API",
+      "classification_kind": "industry_category",
+      "layer_id": "development",
+      "parent_id": "V3-DEV-TOOLS",
+      "sort": 27,
+      "icon": "workflow"
+    },
+    "V3-MODEL": {
+      "id": "V3-MODEL",
+      "kind": "classification",
+      "name": "基础模型",
+      "classification_kind": "industry_category",
+      "layer_id": "foundation",
+      "parent_id": "V3-BASE-DATA",
+      "sort": 15,
+      "icon": "cube"
+    },
+    "V3-MULTIMODAL": {
+      "id": "V3-MULTIMODAL",
+      "kind": "classification",
+      "name": "多模态模型",
+      "classification_kind": "industry_category",
+      "layer_id": "foundation",
+      "parent_id": "V3-BASE-DATA",
+      "sort": 16,
+      "icon": "cube"
+    },
+    "V3-OP-DELIVERY": {
+      "id": "V3-OP-DELIVERY",
+      "kind": "classification",
+      "name": "项目与内容",
+      "classification_kind": "industry_category",
+      "layer_id": "operation",
+      "parent_id": "V3-MAP",
+      "sort": 33,
+      "icon": "document"
+    },
+    "V3-OP-PRODUCT": {
+      "id": "V3-OP-PRODUCT",
+      "kind": "classification",
+      "name": "产品与订阅",
+      "classification_kind": "industry_category",
+      "layer_id": "operation",
+      "parent_id": "V3-MAP",
+      "sort": 29,
+      "icon": "code"
+    },
+    "V3-OP-TRADE": {
+      "id": "V3-OP-TRADE",
+      "kind": "classification",
+      "name": "交易与结算",
+      "classification_kind": "industry_category",
+      "layer_id": "operation",
+      "parent_id": "V3-MAP",
+      "sort": 36,
+      "icon": "shop"
+    },
+    "V3-ORDERS": {
+      "id": "V3-ORDERS",
+      "kind": "classification",
+      "name": "场景与订单",
+      "classification_kind": "industry_category",
+      "layer_id": "support",
+      "parent_id": "V3-SUP-COMM",
+      "sort": 5,
+      "icon": "document"
+    },
+    "V3-PROJECT": {
+      "id": "V3-PROJECT",
+      "kind": "classification",
+      "name": "项目交付",
+      "classification_kind": "industry_category",
+      "layer_id": "operation",
+      "parent_id": "V3-OP-DELIVERY",
+      "sort": 34,
+      "icon": "document"
+    },
+    "V3-RAG": {
+      "id": "V3-RAG",
+      "kind": "classification",
+      "name": "RAG",
+      "classification_kind": "industry_category",
+      "layer_id": "development",
+      "parent_id": "V3-DEV-KNOW",
+      "sort": 24,
+      "icon": "layers"
+    },
+    "V3-SETTLEMENT": {
+      "id": "V3-SETTLEMENT",
+      "kind": "classification",
+      "name": "收付结算",
+      "classification_kind": "industry_category",
+      "layer_id": "operation",
+      "parent_id": "V3-OP-TRADE",
+      "sort": 38,
+      "icon": "wallet"
+    },
+    "V3-SKILLS": {
+      "id": "V3-SKILLS",
+      "kind": "classification",
+      "name": "Skills",
+      "classification_kind": "industry_category",
+      "layer_id": "development",
+      "parent_id": "V3-DEV-TOOLS",
+      "sort": 26,
+      "icon": "code"
+    },
+    "V3-SOFTWARE": {
+      "id": "V3-SOFTWARE",
+      "kind": "classification",
+      "name": "软件与Skills销售",
+      "classification_kind": "industry_category",
+      "layer_id": "operation",
+      "parent_id": "V3-OP-PRODUCT",
+      "sort": 30,
+      "icon": "code"
+    },
+    "V3-SPACE": {
+      "id": "V3-SPACE",
+      "kind": "classification",
+      "name": "人才与空间",
+      "classification_kind": "industry_category",
+      "layer_id": "support",
+      "parent_id": "V3-SUP-COMM",
+      "sort": 6,
+      "icon": "people"
+    },
+    "V3-SUBSCRIPTION": {
+      "id": "V3-SUBSCRIPTION",
+      "kind": "classification",
+      "name": "订阅与分账",
+      "classification_kind": "industry_category",
+      "layer_id": "operation",
+      "parent_id": "V3-OP-PRODUCT",
+      "sort": 31,
+      "icon": "calendar"
+    },
+    "V3-SUP-COMM": {
+      "id": "V3-SUP-COMM",
+      "kind": "classification",
+      "name": "政府与社区",
+      "classification_kind": "industry_category",
+      "layer_id": "support",
+      "parent_id": "V3-MAP",
+      "sort": 3,
+      "icon": "building"
+    },
+    "V3-SUP-PRO": {
+      "id": "V3-SUP-PRO",
+      "kind": "classification",
+      "name": "专业与金融",
+      "classification_kind": "industry_category",
+      "layer_id": "support",
+      "parent_id": "V3-MAP",
+      "sort": 7,
+      "icon": "people"
+    },
+    "V3-TRADE": {
+      "id": "V3-TRADE",
+      "kind": "classification",
+      "name": "交易平台",
+      "classification_kind": "industry_category",
+      "layer_id": "operation",
+      "parent_id": "V3-OP-TRADE",
+      "sort": 37,
+      "icon": "shop"
+    },
+    "V3-WORKFLOW": {
+      "id": "V3-WORKFLOW",
+      "kind": "classification",
+      "name": "工作流编排",
+      "classification_kind": "industry_category",
+      "layer_id": "development",
+      "parent_id": "V3-DEV-FRAME",
+      "sort": 21,
+      "icon": "workflow"
+    }
+  },
+  "entries": {
+    "CLASS-分类总览-1": {
+      "id": "CLASS-分类总览-1",
+      "kind": "entry",
+      "name": "项目交付型",
+      "entry_kind": "revenue_mode",
+      "icon": "people",
+      "layer_id": "operation",
+      "primary_layer_id": "operation",
+      "anchor_id": null,
+      "sort": 101
+    },
+    "CLASS-分类总览-2": {
+      "id": "CLASS-分类总览-2",
+      "kind": "entry",
+      "name": "产品收费型",
+      "entry_kind": "revenue_mode",
+      "icon": "people",
+      "layer_id": "operation",
+      "primary_layer_id": "operation",
+      "anchor_id": null,
+      "sort": 102
+    },
+    "CLASS-分类总览-3": {
+      "id": "CLASS-分类总览-3",
+      "kind": "entry",
+      "name": "内容分账型",
+      "entry_kind": "revenue_mode",
+      "icon": "people",
+      "layer_id": "operation",
+      "primary_layer_id": "operation",
+      "anchor_id": null,
+      "sort": 103
+    },
+    "IND01": {
+      "id": "IND01",
+      "kind": "entry",
+      "name": "集成电路设计与验证",
+      "entry_kind": "legacy_industry",
+      "icon": "layers",
+      "primary_layer_id": "application",
+      "sort": 114
+    },
+    "IND04": {
+      "id": "IND04",
+      "kind": "entry",
+      "name": "先进制造、设备与能源",
+      "entry_kind": "legacy_industry",
+      "icon": "layers",
+      "primary_layer_id": "application",
+      "sort": 115
+    },
+    "IND05": {
+      "id": "IND05",
+      "kind": "entry",
+      "name": "企业流程、供应链与物流",
+      "entry_kind": "legacy_industry",
+      "icon": "layers",
+      "primary_layer_id": "application",
+      "sort": 116
+    },
+    "IND06": {
+      "id": "IND06",
+      "kind": "entry",
+      "name": "商业运营、电商与内容",
+      "entry_kind": "legacy_industry",
+      "icon": "layers",
+      "primary_layer_id": "application",
+      "sort": 117
+    },
+    "IND07": {
+      "id": "IND07",
+      "kind": "entry",
+      "name": "教育与公共任务",
+      "entry_kind": "legacy_industry",
+      "icon": "layers",
+      "primary_layer_id": "application",
+      "sort": 118
+    },
+    "V3-OPC": {
+      "id": "V3-OPC",
+      "kind": "entry",
+      "name": "OPC客群",
+      "entry_kind": "audience",
+      "icon": "people",
+      "layer_id": "application",
+      "primary_layer_id": "application",
+      "anchor_id": "V3-APPLICATION",
+      "sort": 100
+    }
+  },
+  "geography": {
+    "node_definitions": {
+      "CN-C-3201": {
+        "id": "CN-C-3201",
+        "name": "南京",
+        "level": "city",
+        "parent_id": "CN-P-32",
+        "sort": 3201
+      },
+      "CN-C-3204": {
+        "id": "CN-C-3204",
+        "name": "常州",
+        "level": "city",
+        "parent_id": "CN-P-32",
+        "sort": 3204
+      },
+      "CN-C-3205": {
+        "id": "CN-C-3205",
+        "name": "苏州",
+        "level": "city",
+        "parent_id": "CN-P-32",
+        "sort": 3205
+      },
+      "CN-C-3301": {
+        "id": "CN-C-3301",
+        "name": "杭州",
+        "level": "city",
+        "parent_id": "CN-P-33",
+        "sort": 3301
+      },
+      "CN-C-3302": {
+        "id": "CN-C-3302",
+        "name": "宁波",
+        "level": "city",
+        "parent_id": "CN-P-33",
+        "sort": 3302
+      },
+      "CN-C-3502": {
+        "id": "CN-C-3502",
+        "name": "厦门",
+        "level": "city",
+        "parent_id": "CN-P-35",
+        "sort": 3502
+      },
+      "CN-C-3702": {
+        "id": "CN-C-3702",
+        "name": "青岛",
+        "level": "city",
+        "parent_id": "CN-P-37",
+        "sort": 3702
+      },
+      "CN-C-4101": {
+        "id": "CN-C-4101",
+        "name": "郑州",
+        "level": "city",
+        "parent_id": "CN-P-41",
+        "sort": 4101
+      },
+      "CN-C-4201": {
+        "id": "CN-C-4201",
+        "name": "武汉",
+        "level": "city",
+        "parent_id": "CN-P-42",
+        "sort": 4201
+      },
+      "CN-C-4401": {
+        "id": "CN-C-4401",
+        "name": "广州",
+        "level": "city",
+        "parent_id": "CN-P-44",
+        "sort": 4401
+      },
+      "CN-C-4403": {
+        "id": "CN-C-4403",
+        "name": "深圳",
+        "level": "city",
+        "parent_id": "CN-P-44",
+        "sort": 4403
+      },
+      "CN-C-5101": {
+        "id": "CN-C-5101",
+        "name": "成都",
+        "level": "city",
+        "parent_id": "CN-P-51",
+        "sort": 5101
+      },
+      "CN-D-310104": {
+        "id": "CN-D-310104",
+        "name": "徐汇区",
+        "level": "district",
+        "parent_id": "CN-P-31",
+        "sort": 310104
+      },
+      "CN-D-310106": {
+        "id": "CN-D-310106",
+        "name": "静安区",
+        "level": "district",
+        "parent_id": "CN-P-31",
+        "sort": 310106
+      },
+      "CN-D-310110": {
+        "id": "CN-D-310110",
+        "name": "杨浦区",
+        "level": "district",
+        "parent_id": "CN-P-31",
+        "sort": 310110
+      },
+      "CN-D-310112": {
+        "id": "CN-D-310112",
+        "name": "闵行区",
+        "level": "district",
+        "parent_id": "CN-P-31",
+        "sort": 310112
+      },
+      "CN-D-310115": {
+        "id": "CN-D-310115",
+        "name": "浦东新区",
+        "level": "district",
+        "parent_id": "CN-P-31",
+        "sort": 310115
+      },
+      "CN-D-320114": {
+        "id": "CN-D-320114",
+        "name": "雨花台区",
+        "level": "district",
+        "parent_id": "CN-C-3201",
+        "sort": 320114
+      },
+      "CN-D-320576": {
+        "id": "CN-D-320576",
+        "name": "苏州工业园区",
+        "level": "district",
+        "parent_id": "CN-C-3205",
+        "sort": 320576
+      },
+      "CN-D-320583": {
+        "id": "CN-D-320583",
+        "name": "昆山市",
+        "level": "district",
+        "parent_id": "CN-C-3205",
+        "sort": 320583
+      },
+      "CN-D-330102": {
+        "id": "CN-D-330102",
+        "name": "上城区",
+        "level": "district",
+        "parent_id": "CN-C-3301",
+        "sort": 330102
+      },
+      "CN-D-330108": {
+        "id": "CN-D-330108",
+        "name": "滨江区",
+        "level": "district",
+        "parent_id": "CN-C-3301",
+        "sort": 330108
+      },
+      "CN-D-440307": {
+        "id": "CN-D-440307",
+        "name": "龙岗区",
+        "level": "district",
+        "parent_id": "CN-C-4403",
+        "sort": 440307
+      },
+      "CN-P-11": {
+        "id": "CN-P-11",
+        "name": "北京",
+        "level": "province",
+        "parent_id": null,
+        "sort": 11
+      },
+      "CN-P-31": {
+        "id": "CN-P-31",
+        "name": "上海",
+        "level": "province",
+        "parent_id": null,
+        "sort": 31
+      },
+      "CN-P-32": {
+        "id": "CN-P-32",
+        "name": "江苏省",
+        "level": "province",
+        "parent_id": null,
+        "sort": 32
+      },
+      "CN-P-33": {
+        "id": "CN-P-33",
+        "name": "浙江省",
+        "level": "province",
+        "parent_id": null,
+        "sort": 33
+      },
+      "CN-P-35": {
+        "id": "CN-P-35",
+        "name": "福建省",
+        "level": "province",
+        "parent_id": null,
+        "sort": 35
+      },
+      "CN-P-37": {
+        "id": "CN-P-37",
+        "name": "山东省",
+        "level": "province",
+        "parent_id": null,
+        "sort": 37
+      },
+      "CN-P-41": {
+        "id": "CN-P-41",
+        "name": "河南省",
+        "level": "province",
+        "parent_id": null,
+        "sort": 41
+      },
+      "CN-P-42": {
+        "id": "CN-P-42",
+        "name": "湖北省",
+        "level": "province",
+        "parent_id": null,
+        "sort": 42
+      },
+      "CN-P-44": {
+        "id": "CN-P-44",
+        "name": "广东省",
+        "level": "province",
+        "parent_id": null,
+        "sort": 44
+      },
+      "CN-P-51": {
+        "id": "CN-P-51",
+        "name": "四川省",
+        "level": "province",
+        "parent_id": null,
+        "sort": 51
+      },
+      "COUNTRY-AE": {
+        "id": "COUNTRY-AE",
+        "name": "阿联酋",
+        "level": "country",
+        "parent_id": "OVERSEAS",
+        "sort": 0
+      },
+      "COUNTRY-CA": {
+        "id": "COUNTRY-CA",
+        "name": "加拿大",
+        "level": "country",
+        "parent_id": "OVERSEAS",
+        "sort": 0
+      },
+      "COUNTRY-US": {
+        "id": "COUNTRY-US",
+        "name": "美国",
+        "level": "country",
+        "parent_id": "OVERSEAS",
+        "sort": 0
+      },
+      "HK": {
+        "id": "HK",
+        "name": "香港",
+        "level": "region",
+        "parent_id": null,
+        "sort": 81
+      },
+      "OS-AE-ABUDHABI": {
+        "id": "OS-AE-ABUDHABI",
+        "name": "Abu Dhabi",
+        "level": "city",
+        "parent_id": "COUNTRY-AE",
+        "sort": 0
+      },
+      "OS-CA-MONTREAL": {
+        "id": "OS-CA-MONTREAL",
+        "name": "Montréal",
+        "level": "city",
+        "parent_id": "COUNTRY-CA",
+        "sort": 0
+      },
+      "OS-US-CAMBRIDGE": {
+        "id": "OS-US-CAMBRIDGE",
+        "name": "Cambridge",
+        "level": "city",
+        "parent_id": "COUNTRY-US",
+        "sort": 0
+      },
+      "OS-US-NEWYORK": {
+        "id": "OS-US-NEWYORK",
+        "name": "New York",
+        "level": "city",
+        "parent_id": "COUNTRY-US",
+        "sort": 0
+      },
+      "OVERSEAS": {
+        "id": "OVERSEAS",
+        "name": "海外",
+        "level": "overseas",
+        "parent_id": null,
+        "sort": 900
+      },
+      "TW": {
+        "id": "TW",
+        "name": "台湾",
+        "level": "region",
+        "parent_id": null,
+        "sort": 71
+      },
+      "TW-CITY-TAIPEI": {
+        "id": "TW-CITY-TAIPEI",
+        "name": "Taipei",
+        "level": "city",
+        "parent_id": "TW",
+        "sort": 0
+      },
+      "TW-TAIPEI-XINYI": {
+        "id": "TW-TAIPEI-XINYI",
+        "name": "Xinyi",
+        "level": "district",
+        "parent_id": "TW-CITY-TAIPEI",
+        "sort": 0
+      },
+      "UNKNOWN": {
+        "id": "UNKNOWN",
+        "name": "地域未知",
+        "level": "unknown",
+        "parent_id": null,
+        "sort": 999
+      }
+    },
+    "aliases": {
+      "CN-C-1101": "CN-P-11",
+      "CN-C-1201": "CN-P-12",
+      "CN-C-3101": "CN-P-31",
+      "CN-C-5001": "CN-P-50",
+      "CN-C-5002": "CN-P-50"
+    },
+    "jurisdiction": [
+      {
+        "name": "杭州",
+        "geo_id": "CN-C-3301"
+      },
+      {
+        "name": "苏州",
+        "geo_id": "CN-C-3205"
+      }
+    ],
+    "jurisdiction_version": "public-demo-regions-v1",
+    "version": "demo-text-geography.1",
+    "records": [
+      {
+        "synthetic": true,
+        "subject_id": "DEMO-SUBJECT-LENS",
+        "place": {
+          "country": "中国",
+          "province_id": "CN-P-33",
+          "province": "浙江省",
+          "city": "杭州",
+          "city_id": "CN-C-3301"
+        },
+        "geo_path": [
+          "CN-P-33",
+          "CN-C-3301"
+        ],
+        "query_eligible": true,
+        "public": true,
+        "raw": "浙江省／杭州",
+        "source_ids": [
+          "DEMO-SOURCE-LENS"
+        ],
+        "kind": "示例地区",
+        "as_of": "2026-11-18",
+        "status": "synthetic"
+      },
+      {
+        "synthetic": true,
+        "subject_id": "DEMO-SUBJECT-WEAVE",
+        "place": {
+          "country": "中国",
+          "province_id": "CN-P-32",
+          "province": "江苏省",
+          "city": "苏州",
+          "city_id": "CN-C-3205"
+        },
+        "geo_path": [
+          "CN-P-32",
+          "CN-C-3205"
+        ],
+        "query_eligible": true,
+        "public": true,
+        "raw": "江苏省／苏州",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ],
+        "kind": "示例地区",
+        "as_of": "2026-11-18",
+        "status": "synthetic"
+      },
+      {
+        "synthetic": true,
+        "subject_id": "DEMO-SUBJECT-SAND",
+        "place": {
+          "country": "中国",
+          "province_id": "CN-P-31",
+          "province": "上海",
+          "city": "徐汇区",
+          "city_id": "CN-D-310104"
+        },
+        "geo_path": [
+          "CN-P-31",
+          "CN-D-310104"
+        ],
+        "query_eligible": true,
+        "public": true,
+        "raw": "上海／徐汇区",
+        "source_ids": [
+          "DEMO-SOURCE-SAND"
+        ],
+        "kind": "示例地区",
+        "as_of": "2026-11-18",
+        "status": "synthetic"
+      },
+      {
+        "synthetic": true,
+        "subject_id": "DEMO-SUBJECT-SONG",
+        "place": {
+          "country": "中国",
+          "province_id": "CN-P-44",
+          "province": "广东省",
+          "city": "广州",
+          "city_id": "CN-C-4401"
+        },
+        "geo_path": [
+          "CN-P-44",
+          "CN-C-4401"
+        ],
+        "query_eligible": true,
+        "public": true,
+        "raw": "广东省／广州",
+        "source_ids": [
+          "DEMO-SOURCE-SONG"
+        ],
+        "kind": "示例地区",
+        "as_of": "2026-11-18",
+        "status": "synthetic"
+      },
+      {
+        "synthetic": true,
+        "subject_id": "DEMO-SUBJECT-VALE",
+        "place": {
+          "country": "中国",
+          "province_id": "CN-P-11",
+          "province": "北京"
+        },
+        "geo_path": [
+          "CN-P-11"
+        ],
+        "query_eligible": true,
+        "public": true,
+        "raw": "北京",
+        "source_ids": [
+          "DEMO-SOURCE-VALE"
+        ],
+        "kind": "示例地区",
+        "as_of": "2026-11-18",
+        "status": "synthetic"
+      },
+      {
+        "synthetic": true,
+        "subject_id": "DEMO-SUBJECT-FOLD",
+        "place": {
+          "country": "中国",
+          "province_id": "CN-P-33",
+          "province": "浙江省",
+          "city": "杭州",
+          "city_id": "CN-C-3301"
+        },
+        "geo_path": [
+          "CN-P-33",
+          "CN-C-3301"
+        ],
+        "query_eligible": true,
+        "public": true,
+        "raw": "浙江省／杭州",
+        "source_ids": [
+          "DEMO-SOURCE-FOLD"
+        ],
+        "kind": "示例地区",
+        "as_of": "2026-11-18",
+        "status": "synthetic"
+      },
+      {
+        "synthetic": true,
+        "subject_id": "DEMO-SUBJECT-MESH",
+        "place": {
+          "country": "中国",
+          "province_id": "CN-P-31",
+          "province": "上海",
+          "city": "徐汇区",
+          "city_id": "CN-D-310104"
+        },
+        "geo_path": [
+          "CN-P-31",
+          "CN-D-310104"
+        ],
+        "query_eligible": true,
+        "public": true,
+        "raw": "上海／徐汇区",
+        "source_ids": [
+          "DEMO-SOURCE-MESH"
+        ],
+        "kind": "示例地区",
+        "as_of": "2026-11-18",
+        "status": "synthetic"
+      },
+      {
+        "synthetic": true,
+        "subject_id": "DEMO-SUBJECT-CHART",
+        "place": {
+          "country": "中国",
+          "province_id": "CN-P-51",
+          "province": "四川省",
+          "city": "成都",
+          "city_id": "CN-C-5101"
+        },
+        "geo_path": [
+          "CN-P-51",
+          "CN-C-5101"
+        ],
+        "query_eligible": true,
+        "public": true,
+        "raw": "四川省／成都",
+        "source_ids": [
+          "DEMO-SOURCE-CHART"
+        ],
+        "kind": "示例地区",
+        "as_of": "2026-11-18",
+        "status": "synthetic"
+      }
+    ],
+    "community_records": [
+      {
+        "synthetic": true,
+        "community_id": "DEMO-COMMUNITY-ORBIT",
+        "place": {
+          "country": "中国",
+          "province_id": "CN-P-33",
+          "province": "浙江省",
+          "city": "杭州",
+          "city_id": "CN-C-3301"
+        },
+        "geo_path": [
+          "CN-P-33",
+          "CN-C-3301"
+        ],
+        "query_eligible": true,
+        "public": true,
+        "raw": "浙江省／杭州",
+        "source_ids": [
+          "DEMO-SOURCE-COMM-ORBIT"
+        ],
+        "kind": "示例地区",
+        "as_of": "2026-11-18",
+        "status": "synthetic"
+      },
+      {
+        "synthetic": true,
+        "community_id": "DEMO-COMMUNITY-STUDIO",
+        "place": {
+          "country": "中国",
+          "province_id": "CN-P-33",
+          "province": "浙江省",
+          "city": "杭州",
+          "city_id": "CN-C-3301"
+        },
+        "geo_path": [
+          "CN-P-33",
+          "CN-C-3301"
+        ],
+        "query_eligible": true,
+        "public": true,
+        "raw": "浙江省／杭州",
+        "source_ids": [
+          "DEMO-SOURCE-COMM-STUDIO"
+        ],
+        "kind": "示例地区",
+        "as_of": "2026-11-18",
+        "status": "synthetic"
+      },
+      {
+        "synthetic": true,
+        "community_id": "DEMO-COMMUNITY-BENCH",
+        "place": {
+          "country": "中国",
+          "province_id": "CN-P-32",
+          "province": "江苏省",
+          "city": "苏州",
+          "city_id": "CN-C-3205"
+        },
+        "geo_path": [
+          "CN-P-32",
+          "CN-C-3205"
+        ],
+        "query_eligible": true,
+        "public": true,
+        "raw": "江苏省／苏州",
+        "source_ids": [
+          "DEMO-SOURCE-COMM-BENCH"
+        ],
+        "kind": "示例地区",
+        "as_of": "2026-11-18",
+        "status": "synthetic"
+      }
+    ],
+    "options": []
+  },
+  "sources": {
+    "DEMO-SOURCE-LENS": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-LENS",
+      "title": "合成记录 · 教程素材授权",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/lens",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    },
+    "DEMO-SOURCE-WEAVE": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-WEAVE",
+      "title": "合成记录 · 设备巡检项目",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/weave",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    },
+    "DEMO-SOURCE-SAND": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-SAND",
+      "title": "合成记录 · 光学测量实验",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/sand",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    },
+    "DEMO-SOURCE-SONG": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-SONG",
+      "title": "合成记录 · 音景素材分账",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/song",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    },
+    "DEMO-SOURCE-VALE": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-VALE",
+      "title": "合成记录 · 运维工具订阅",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/vale",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    },
+    "DEMO-SOURCE-FOLD": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-FOLD",
+      "title": "合成记录 · 课程任务协作",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/fold",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    },
+    "DEMO-SOURCE-MESH": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-MESH",
+      "title": "合成记录 · 工序排班演练",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/mesh",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    },
+    "DEMO-SOURCE-CHART": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-CHART",
+      "title": "合成记录 · 研讨资料编录",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/chart",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    },
+    "DEMO-SOURCE-UNLOCATED": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-UNLOCATED",
+      "title": "合成记录 · 披露口径演练",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/unlocated",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    },
+    "DEMO-SOURCE-COMM-ORBIT": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-COMM-ORBIT",
+      "title": "合成记录 · 示例·折线协作场",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/comm-orbit",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    },
+    "DEMO-SOURCE-COMM-STUDIO": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-COMM-STUDIO",
+      "title": "合成记录 · 示例·稿笺候选空间",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/comm-studio",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    },
+    "DEMO-SOURCE-COMM-BENCH": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-COMM-BENCH",
+      "title": "合成记录 · 示例·方格试作场",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/comm-bench",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    },
+    "DEMO-SOURCE-MECHANISM": {
+      "synthetic": true,
+      "id": "DEMO-SOURCE-MECHANISM",
+      "title": "合成记录 · 分账机制示例",
+      "publisher": "Atlas 示例，独立虚构",
+      "url": "https://example.invalid/atlas-demo/mechanism",
+      "checked_at": "2026-12-07",
+      "published_at": "2026-11-18",
+      "source_type": "synthetic_notice"
+    }
+  },
+  "assets": {},
+  "testOverlay": [],
+  "unresolved": [],
+  "subjects": {
+    "DEMO-SUBJECT-LENS": {
+      "synthetic": true,
+      "subject_id": "DEMO-SUBJECT-LENS",
+      "name": "示例·格帧工具组",
+      "aliases": [],
+      "subject_type": "个人工作室",
+      "identity_status": "合成主体",
+      "summary": "为公开示例独立构造的经营角色。",
+      "source_ids": [
+        "DEMO-SOURCE-LENS"
+      ]
+    },
+    "DEMO-SUBJECT-WEAVE": {
+      "synthetic": true,
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "name": "示例·迟纬协作组",
+      "aliases": [],
+      "subject_type": "小团队",
+      "identity_status": "合成主体",
+      "summary": "为公开示例独立构造的经营角色。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-SUBJECT-SAND": {
+      "synthetic": true,
+      "subject_id": "DEMO-SUBJECT-SAND",
+      "name": "示例·砂阶实验组",
+      "aliases": [],
+      "subject_type": "研发团队",
+      "identity_status": "合成主体",
+      "summary": "为公开示例独立构造的经营角色。",
+      "source_ids": [
+        "DEMO-SOURCE-SAND"
+      ]
+    },
+    "DEMO-SUBJECT-SONG": {
+      "synthetic": true,
+      "subject_id": "DEMO-SUBJECT-SONG",
+      "name": "示例·余拍音频组",
+      "aliases": [],
+      "subject_type": "个人工作室",
+      "identity_status": "合成主体",
+      "summary": "为公开示例独立构造的经营角色。",
+      "source_ids": [
+        "DEMO-SOURCE-SONG"
+      ]
+    },
+    "DEMO-SUBJECT-VALE": {
+      "synthetic": true,
+      "subject_id": "DEMO-SUBJECT-VALE",
+      "name": "示例·岚尺演练组",
+      "aliases": [],
+      "subject_type": "小团队",
+      "identity_status": "合成主体",
+      "summary": "为公开示例独立构造的经营角色。",
+      "source_ids": [
+        "DEMO-SOURCE-VALE"
+      ]
+    },
+    "DEMO-SUBJECT-FOLD": {
+      "synthetic": true,
+      "subject_id": "DEMO-SUBJECT-FOLD",
+      "name": "示例·折桅排课组",
+      "aliases": [],
+      "subject_type": "小团队",
+      "identity_status": "合成主体",
+      "summary": "为公开示例独立构造的经营角色。",
+      "source_ids": [
+        "DEMO-SOURCE-FOLD"
+      ]
+    },
+    "DEMO-SUBJECT-MESH": {
+      "synthetic": true,
+      "subject_id": "DEMO-SUBJECT-MESH",
+      "name": "示例·环隼调度组",
+      "aliases": [],
+      "subject_type": "小团队",
+      "identity_status": "合成主体",
+      "summary": "为公开示例独立构造的经营角色。",
+      "source_ids": [
+        "DEMO-SOURCE-MESH"
+      ]
+    },
+    "DEMO-SUBJECT-CHART": {
+      "synthetic": true,
+      "subject_id": "DEMO-SUBJECT-CHART",
+      "name": "示例·纸岬文档组",
+      "aliases": [],
+      "subject_type": "教育团队",
+      "identity_status": "合成主体",
+      "summary": "为公开示例独立构造的经营角色。",
+      "source_ids": [
+        "DEMO-SOURCE-CHART"
+      ]
+    },
+    "DEMO-SUBJECT-UNLOCATED": {
+      "synthetic": true,
+      "subject_id": "DEMO-SUBJECT-UNLOCATED",
+      "name": "示例·无址成员组",
+      "aliases": [],
+      "subject_type": "个人工作室",
+      "identity_status": "合成主体",
+      "summary": "为公开示例独立构造的经营角色。",
+      "source_ids": [
+        "DEMO-SOURCE-UNLOCATED"
+      ]
+    }
+  },
+  "products": {
+    "DEMO-PRODUCT-LENS": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-LENS",
+      "name": "示例组件 · 教程素材授权",
+      "owner_id": "DEMO-SUBJECT-LENS",
+      "source_ids": [
+        "DEMO-SOURCE-LENS"
+      ]
+    },
+    "DEMO-PRODUCT-WEAVE": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WEAVE",
+      "name": "示例组件 · 设备巡检项目",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-PRODUCT-SAND": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-SAND",
+      "name": "示例组件 · 光学测量实验",
+      "owner_id": "DEMO-SUBJECT-SAND",
+      "source_ids": [
+        "DEMO-SOURCE-SAND"
+      ]
+    },
+    "DEMO-PRODUCT-SONG": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-SONG",
+      "name": "示例组件 · 音景素材分账",
+      "owner_id": "DEMO-SUBJECT-SONG",
+      "source_ids": [
+        "DEMO-SOURCE-SONG"
+      ]
+    },
+    "DEMO-PRODUCT-VALE": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-VALE",
+      "name": "示例组件 · 运维工具订阅",
+      "owner_id": "DEMO-SUBJECT-VALE",
+      "source_ids": [
+        "DEMO-SOURCE-VALE"
+      ]
+    },
+    "DEMO-PRODUCT-FOLD": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-FOLD",
+      "name": "示例组件 · 课程任务协作",
+      "owner_id": "DEMO-SUBJECT-FOLD",
+      "source_ids": [
+        "DEMO-SOURCE-FOLD"
+      ]
+    },
+    "DEMO-PRODUCT-MESH": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-MESH",
+      "name": "示例组件 · 工序排班演练",
+      "owner_id": "DEMO-SUBJECT-MESH",
+      "source_ids": [
+        "DEMO-SOURCE-MESH"
+      ]
+    },
+    "DEMO-PRODUCT-CHART": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-CHART",
+      "name": "示例组件 · 研讨资料编录",
+      "owner_id": "DEMO-SUBJECT-CHART",
+      "source_ids": [
+        "DEMO-SOURCE-CHART"
+      ]
+    },
+    "DEMO-PRODUCT-UNLOCATED": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-UNLOCATED",
+      "name": "示例组件 · 披露口径演练",
+      "owner_id": "DEMO-SUBJECT-UNLOCATED",
+      "source_ids": [
+        "DEMO-SOURCE-UNLOCATED"
+      ]
+    },
+    "DEMO-PRODUCT-WORK-20": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WORK-20",
+      "name": "示例组件 · 工件识别（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-PRODUCT-WORK-21": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WORK-21",
+      "name": "示例组件 · 巡检复核（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-PRODUCT-WORK-22": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WORK-22",
+      "name": "示例组件 · 批次归并（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-PRODUCT-WORK-23": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WORK-23",
+      "name": "示例组件 · 工具点检（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-PRODUCT-WORK-24": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WORK-24",
+      "name": "示例组件 · 工单派发（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-PRODUCT-WORK-25": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WORK-25",
+      "name": "示例组件 · 信号回放（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-PRODUCT-WORK-26": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WORK-26",
+      "name": "示例组件 · 车间排班（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-PRODUCT-WORK-27": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WORK-27",
+      "name": "示例组件 · 告警归类（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-PRODUCT-WORK-28": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WORK-28",
+      "name": "示例组件 · 能耗比对（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-PRODUCT-WORK-29": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WORK-29",
+      "name": "示例组件 · 设备日志归整（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-PRODUCT-WORK-30": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WORK-30",
+      "name": "示例组件 · 异常分桶（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-PRODUCT-WORK-31": {
+      "synthetic": true,
+      "id": "DEMO-PRODUCT-WORK-31",
+      "name": "示例组件 · 保养日历（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    }
+  },
+  "businesses": {
+    "DEMO-BIZ-LENS": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-LENS",
+      "kind": "business",
+      "name": "教程素材授权",
+      "owner_id": "DEMO-SUBJECT-LENS",
+      "product_ids": [
+        "DEMO-PRODUCT-LENS"
+      ],
+      "primary_container_id": "POLICY-SCENE-COMMERCE",
+      "primary_layer_id": "application",
+      "sort": 0,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-LENS"
+      ]
+    },
+    "DEMO-BIZ-WEAVE": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WEAVE",
+      "kind": "business",
+      "name": "设备巡检项目",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WEAVE"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 1,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "workflow_id": "DEMO-WORKFLOW-VERIFY"
+    },
+    "DEMO-BIZ-SAND": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-SAND",
+      "kind": "business",
+      "name": "光学测量实验",
+      "owner_id": "DEMO-SUBJECT-SAND",
+      "product_ids": [
+        "DEMO-PRODUCT-SAND"
+      ],
+      "primary_container_id": "POLICY-SCENE-RD",
+      "primary_layer_id": "application",
+      "sort": 2,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-SAND"
+      ]
+    },
+    "DEMO-BIZ-SONG": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-SONG",
+      "kind": "business",
+      "name": "音景素材分账",
+      "owner_id": "DEMO-SUBJECT-SONG",
+      "product_ids": [
+        "DEMO-PRODUCT-SONG"
+      ],
+      "primary_container_id": "POLICY-SCENE-COMMERCE",
+      "primary_layer_id": "application",
+      "sort": 3,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-SONG"
+      ]
+    },
+    "DEMO-BIZ-VALE": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-VALE",
+      "kind": "business",
+      "name": "运维工具订阅",
+      "owner_id": "DEMO-SUBJECT-VALE",
+      "product_ids": [
+        "DEMO-PRODUCT-VALE"
+      ],
+      "primary_container_id": "POLICY-SCENE-COMMERCE",
+      "primary_layer_id": "application",
+      "sort": 4,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-VALE"
+      ]
+    },
+    "DEMO-BIZ-FOLD": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-FOLD",
+      "kind": "business",
+      "name": "课程任务协作",
+      "owner_id": "DEMO-SUBJECT-FOLD",
+      "product_ids": [
+        "DEMO-PRODUCT-FOLD"
+      ],
+      "primary_container_id": "V3-LESSON",
+      "primary_layer_id": "application",
+      "sort": 5,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-FOLD"
+      ]
+    },
+    "DEMO-BIZ-MESH": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-MESH",
+      "kind": "business",
+      "name": "工序排班演练",
+      "owner_id": "DEMO-SUBJECT-MESH",
+      "product_ids": [
+        "DEMO-PRODUCT-MESH"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 6,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-MESH"
+      ]
+    },
+    "DEMO-BIZ-CHART": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-CHART",
+      "kind": "business",
+      "name": "研讨资料编录",
+      "owner_id": "DEMO-SUBJECT-CHART",
+      "product_ids": [
+        "DEMO-PRODUCT-CHART"
+      ],
+      "primary_container_id": "POLICY-SCENE-RESEARCH",
+      "primary_layer_id": "application",
+      "sort": 7,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-CHART"
+      ]
+    },
+    "DEMO-BIZ-UNLOCATED": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-UNLOCATED",
+      "kind": "business",
+      "name": "披露口径演练",
+      "owner_id": "DEMO-SUBJECT-UNLOCATED",
+      "product_ids": [
+        "DEMO-PRODUCT-UNLOCATED"
+      ],
+      "primary_container_id": "POLICY-SCENE-COMMERCE",
+      "primary_layer_id": "application",
+      "sort": 8,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-UNLOCATED"
+      ]
+    },
+    "DEMO-BIZ-WORK-20": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WORK-20",
+      "kind": "business",
+      "name": "工件识别（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-20"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 20,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-BIZ-WORK-21": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WORK-21",
+      "kind": "business",
+      "name": "巡检复核（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-21"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 21,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-BIZ-WORK-22": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WORK-22",
+      "kind": "business",
+      "name": "批次归并（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-22"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 22,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-BIZ-WORK-23": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WORK-23",
+      "kind": "business",
+      "name": "工具点检（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-23"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 23,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-BIZ-WORK-24": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WORK-24",
+      "kind": "business",
+      "name": "工单派发（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-24"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 24,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-BIZ-WORK-25": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WORK-25",
+      "kind": "business",
+      "name": "信号回放（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-25"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 25,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-BIZ-WORK-26": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WORK-26",
+      "kind": "business",
+      "name": "车间排班（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-26"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 26,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-BIZ-WORK-27": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WORK-27",
+      "kind": "business",
+      "name": "告警归类（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-27"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 27,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-BIZ-WORK-28": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WORK-28",
+      "kind": "business",
+      "name": "能耗比对（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-28"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 28,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-BIZ-WORK-29": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WORK-29",
+      "kind": "business",
+      "name": "设备日志归整（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-29"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 29,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-BIZ-WORK-30": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WORK-30",
+      "kind": "business",
+      "name": "异常分桶（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-30"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 30,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-BIZ-WORK-31": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-WORK-31",
+      "kind": "business",
+      "name": "保养日历（示例）",
+      "owner_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-31"
+      ],
+      "primary_container_id": "POLICY-SCENE-MANUFACTURING",
+      "primary_layer_id": "application",
+      "sort": 31,
+      "can_render": true,
+      "can_open": true,
+      "summary": "独立合成演练，仅验证产业资料的挂载和查询。",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ]
+    },
+    "DEMO-BIZ-MECHANISM": {
+      "synthetic": true,
+      "id": "DEMO-BIZ-MECHANISM",
+      "kind": "business",
+      "name": "分账机制（示意）",
+      "owner_id": null,
+      "product_ids": [],
+      "primary_layer_id": "operation",
+      "can_render": false,
+      "summary": "按约定样本核可分配收入、扣减项与结算时点；本例没有对应真实平台。",
+      "source_ids": [
+        "DEMO-SOURCE-MECHANISM"
+      ]
+    }
+  },
+  "businessCards": {
+    "DEMO-BIZ-LENS": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-LENS",
+      "subject_id": "DEMO-SUBJECT-LENS",
+      "product_ids": [
+        "DEMO-PRODUCT-LENS"
+      ],
+      "title": "教程素材授权",
+      "operator": "示例·格帧工具组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-LENS"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-LENS",
+          "label": "怎么收费",
+          "text": "示例：按使用范围约定订阅。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-LENS"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WEAVE": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WEAVE",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WEAVE"
+      ],
+      "title": "设备巡检项目",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WEAVE",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-SAND": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-SAND",
+      "subject_id": "DEMO-SUBJECT-SAND",
+      "product_ids": [
+        "DEMO-PRODUCT-SAND"
+      ],
+      "title": "光学测量实验",
+      "operator": "示例·砂阶实验组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-SAND"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-SAND",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-SAND"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-SONG": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-SONG",
+      "subject_id": "DEMO-SUBJECT-SONG",
+      "product_ids": [
+        "DEMO-PRODUCT-SONG"
+      ],
+      "title": "音景素材分账",
+      "operator": "示例·余拍音频组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-SONG"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-SONG",
+          "label": "怎么收费",
+          "text": "示例：按使用统计示意分成。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-SONG"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-VALE": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-VALE",
+      "subject_id": "DEMO-SUBJECT-VALE",
+      "product_ids": [
+        "DEMO-PRODUCT-VALE"
+      ],
+      "title": "运维工具订阅",
+      "operator": "示例·岚尺演练组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-VALE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-VALE",
+          "label": "怎么收费",
+          "text": "示例：按使用范围约定订阅。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-VALE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-FOLD": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-FOLD",
+      "subject_id": "DEMO-SUBJECT-FOLD",
+      "product_ids": [
+        "DEMO-PRODUCT-FOLD"
+      ],
+      "title": "课程任务协作",
+      "operator": "示例·折桅排课组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-FOLD"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-FOLD",
+          "label": "怎么收费",
+          "text": "示例：按使用范围约定订阅。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-FOLD"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-MESH": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-MESH",
+      "subject_id": "DEMO-SUBJECT-MESH",
+      "product_ids": [
+        "DEMO-PRODUCT-MESH"
+      ],
+      "title": "工序排班演练",
+      "operator": "示例·环隼调度组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-MESH"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-MESH",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-MESH"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-CHART": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-CHART",
+      "subject_id": "DEMO-SUBJECT-CHART",
+      "product_ids": [
+        "DEMO-PRODUCT-CHART"
+      ],
+      "title": "研讨资料编录",
+      "operator": "示例·纸岬文档组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-CHART"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-CHART",
+          "label": "怎么收费",
+          "text": "示例：按使用范围约定订阅。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-CHART"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-UNLOCATED": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-UNLOCATED",
+      "subject_id": "DEMO-SUBJECT-UNLOCATED",
+      "product_ids": [
+        "DEMO-PRODUCT-UNLOCATED"
+      ],
+      "title": "披露口径演练",
+      "operator": "示例·无址成员组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-UNLOCATED"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-UNLOCATED",
+          "label": "怎么收费",
+          "text": "示例：按使用范围约定订阅。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-UNLOCATED"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WORK-20": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WORK-20",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-20"
+      ],
+      "title": "工件识别（示例）",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WORK-20",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WORK-21": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WORK-21",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-21"
+      ],
+      "title": "巡检复核（示例）",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WORK-21",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WORK-22": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WORK-22",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-22"
+      ],
+      "title": "批次归并（示例）",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WORK-22",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WORK-23": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WORK-23",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-23"
+      ],
+      "title": "工具点检（示例）",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WORK-23",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WORK-24": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WORK-24",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-24"
+      ],
+      "title": "工单派发（示例）",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WORK-24",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WORK-25": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WORK-25",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-25"
+      ],
+      "title": "信号回放（示例）",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WORK-25",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WORK-26": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WORK-26",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-26"
+      ],
+      "title": "车间排班（示例）",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WORK-26",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WORK-27": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WORK-27",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-27"
+      ],
+      "title": "告警归类（示例）",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WORK-27",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WORK-28": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WORK-28",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-28"
+      ],
+      "title": "能耗比对（示例）",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WORK-28",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WORK-29": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WORK-29",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-29"
+      ],
+      "title": "设备日志归整（示例）",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WORK-29",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WORK-30": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WORK-30",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-30"
+      ],
+      "title": "异常分桶（示例）",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WORK-30",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    },
+    "DEMO-BIZ-WORK-31": {
+      "synthetic": true,
+      "business_id": "DEMO-BIZ-WORK-31",
+      "subject_id": "DEMO-SUBJECT-WEAVE",
+      "product_ids": [
+        "DEMO-PRODUCT-WORK-31"
+      ],
+      "title": "保养日历（示例）",
+      "operator": "示例·迟纬协作组",
+      "subtitle": "合成示例",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "assets": [],
+      "unknown": [
+        "实际合同与收付情况未提供"
+      ],
+      "mode_status": "示意",
+      "facts": [
+        {
+          "synthetic": true,
+          "id": "DEMO-FACT-WORK-31",
+          "label": "怎么收费",
+          "text": "示例：按交付节点分段报价。无实际金额、合同或收付记录。",
+          "status": "模拟",
+          "as_of": "2026-11-18",
+          "numeric_kind": null,
+          "source_ids": [
+            "DEMO-SOURCE-WEAVE"
+          ]
+        }
+      ]
+    }
+  },
+  "communities": {
+    "DEMO-COMMUNITY-ORBIT": {
+      "synthetic": true,
+      "id": "DEMO-COMMUNITY-ORBIT",
+      "name": "示例·折线协作场",
+      "carrier_type": "示例社区",
+      "directory_mount_id": "V3-GOV",
+      "resources": [],
+      "status": "模拟运营机构",
+      "summary": "虚构渠道，用于演练社区筛选和分户取证。",
+      "source_ids": [
+        "DEMO-SOURCE-COMM-ORBIT"
+      ]
+    },
+    "DEMO-COMMUNITY-STUDIO": {
+      "synthetic": true,
+      "id": "DEMO-COMMUNITY-STUDIO",
+      "name": "示例·稿笺候选空间",
+      "carrier_type": "示例社区",
+      "directory_mount_id": "V3-GOV",
+      "resources": [],
+      "status": "模拟拟创建",
+      "summary": "虚构渠道，用于演练社区筛选和分户取证。",
+      "source_ids": [
+        "DEMO-SOURCE-COMM-STUDIO"
+      ]
+    },
+    "DEMO-COMMUNITY-BENCH": {
+      "synthetic": true,
+      "id": "DEMO-COMMUNITY-BENCH",
+      "name": "示例·方格试作场",
+      "carrier_type": "示例社区",
+      "directory_mount_id": "V3-GOV",
+      "resources": [],
+      "status": "模拟运营机构",
+      "summary": "虚构渠道，用于演练社区筛选和分户取证。",
+      "source_ids": [
+        "DEMO-SOURCE-COMM-BENCH"
+      ]
+    }
+  },
+  "workflows": {
+    "DEMO-WORKFLOW-VERIFY": {
+      "synthetic": true,
+      "id": "DEMO-WORKFLOW-VERIFY",
+      "kind": "workflow",
+      "business_id": "DEMO-BIZ-WEAVE",
+      "display_name": "验收记录工作流（示例）",
+      "source_ids": [
+        "DEMO-SOURCE-WEAVE"
+      ],
+      "steps": []
+    }
+  },
+  "relations": {
+    "mounts": [
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-LENS",
+        "business_id": "DEMO-BIZ-LENS",
+        "classification_id": "POLICY-SCENE-COMMERCE",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-LENS"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WEAVE",
+        "business_id": "DEMO-BIZ-WEAVE",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-SAND",
+        "business_id": "DEMO-BIZ-SAND",
+        "classification_id": "POLICY-SCENE-RD",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-SAND"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-SONG",
+        "business_id": "DEMO-BIZ-SONG",
+        "classification_id": "POLICY-SCENE-COMMERCE",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-SONG"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-VALE",
+        "business_id": "DEMO-BIZ-VALE",
+        "classification_id": "POLICY-SCENE-COMMERCE",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-VALE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-FOLD",
+        "business_id": "DEMO-BIZ-FOLD",
+        "classification_id": "V3-LESSON",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-FOLD"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-MESH",
+        "business_id": "DEMO-BIZ-MESH",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-MESH"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-CHART",
+        "business_id": "DEMO-BIZ-CHART",
+        "classification_id": "POLICY-SCENE-RESEARCH",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-CHART"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-UNLOCATED",
+        "business_id": "DEMO-BIZ-UNLOCATED",
+        "classification_id": "POLICY-SCENE-COMMERCE",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-UNLOCATED"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WORK-20",
+        "business_id": "DEMO-BIZ-WORK-20",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WORK-21",
+        "business_id": "DEMO-BIZ-WORK-21",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WORK-22",
+        "business_id": "DEMO-BIZ-WORK-22",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WORK-23",
+        "business_id": "DEMO-BIZ-WORK-23",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WORK-24",
+        "business_id": "DEMO-BIZ-WORK-24",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WORK-25",
+        "business_id": "DEMO-BIZ-WORK-25",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WORK-26",
+        "business_id": "DEMO-BIZ-WORK-26",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WORK-27",
+        "business_id": "DEMO-BIZ-WORK-27",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WORK-28",
+        "business_id": "DEMO-BIZ-WORK-28",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WORK-29",
+        "business_id": "DEMO-BIZ-WORK-29",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WORK-30",
+        "business_id": "DEMO-BIZ-WORK-30",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MOUNT-WORK-31",
+        "business_id": "DEMO-BIZ-WORK-31",
+        "classification_id": "POLICY-SCENE-MANUFACTURING",
+        "display_policy": "formal",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      }
+    ],
+    "communityLinks": [
+      {
+        "synthetic": true,
+        "relation_id": "DEMO-LINK-LENS",
+        "community_id": "DEMO-COMMUNITY-ORBIT",
+        "subject_id": "DEMO-SUBJECT-LENS",
+        "relation": "用于演练的孵化关系",
+        "relation_type": "incubated",
+        "status": "reported",
+        "as_of": "2026-11-18",
+        "source_ids": [
+          "DEMO-SOURCE-LENS"
+        ]
+      },
+      {
+        "synthetic": true,
+        "relation_id": "DEMO-LINK-FOLD",
+        "community_id": "DEMO-COMMUNITY-ORBIT",
+        "subject_id": "DEMO-SUBJECT-FOLD",
+        "relation": "用于演练的孵化关系",
+        "relation_type": "incubated",
+        "status": "reported",
+        "as_of": "2026-11-18",
+        "source_ids": [
+          "DEMO-SOURCE-FOLD"
+        ]
+      },
+      {
+        "synthetic": true,
+        "relation_id": "DEMO-LINK-UNLOCATED",
+        "community_id": "DEMO-COMMUNITY-ORBIT",
+        "subject_id": "DEMO-SUBJECT-UNLOCATED",
+        "relation": "用于演练的孵化关系",
+        "relation_type": "incubated",
+        "status": "reported",
+        "as_of": "2026-11-18",
+        "source_ids": [
+          "DEMO-SOURCE-UNLOCATED"
+        ]
+      },
+      {
+        "synthetic": true,
+        "relation_id": "DEMO-LINK-WEAVE",
+        "community_id": "DEMO-COMMUNITY-BENCH",
+        "subject_id": "DEMO-SUBJECT-WEAVE",
+        "relation": "用于演练的孵化关系",
+        "relation_type": "incubated",
+        "status": "reported",
+        "as_of": "2026-11-18",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      }
+    ],
+    "modeLinks": [
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-LENS",
+        "business_id": "DEMO-BIZ-LENS",
+        "mode_id": "CLASS-分类总览-2",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-LENS"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WEAVE",
+        "business_id": "DEMO-BIZ-WEAVE",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-SAND",
+        "business_id": "DEMO-BIZ-SAND",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-SAND"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-SONG",
+        "business_id": "DEMO-BIZ-SONG",
+        "mode_id": "CLASS-分类总览-3",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-SONG"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-VALE",
+        "business_id": "DEMO-BIZ-VALE",
+        "mode_id": "CLASS-分类总览-2",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-VALE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-FOLD",
+        "business_id": "DEMO-BIZ-FOLD",
+        "mode_id": "CLASS-分类总览-2",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-FOLD"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-MESH",
+        "business_id": "DEMO-BIZ-MESH",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-MESH"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-CHART",
+        "business_id": "DEMO-BIZ-CHART",
+        "mode_id": "CLASS-分类总览-2",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-CHART"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-UNLOCATED",
+        "business_id": "DEMO-BIZ-UNLOCATED",
+        "mode_id": "CLASS-分类总览-2",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-UNLOCATED"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WORK-20",
+        "business_id": "DEMO-BIZ-WORK-20",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WORK-21",
+        "business_id": "DEMO-BIZ-WORK-21",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WORK-22",
+        "business_id": "DEMO-BIZ-WORK-22",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WORK-23",
+        "business_id": "DEMO-BIZ-WORK-23",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WORK-24",
+        "business_id": "DEMO-BIZ-WORK-24",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WORK-25",
+        "business_id": "DEMO-BIZ-WORK-25",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WORK-26",
+        "business_id": "DEMO-BIZ-WORK-26",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WORK-27",
+        "business_id": "DEMO-BIZ-WORK-27",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WORK-28",
+        "business_id": "DEMO-BIZ-WORK-28",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WORK-29",
+        "business_id": "DEMO-BIZ-WORK-29",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WORK-30",
+        "business_id": "DEMO-BIZ-WORK-30",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      },
+      {
+        "synthetic": true,
+        "id": "DEMO-MODE-WORK-31",
+        "business_id": "DEMO-BIZ-WORK-31",
+        "mode_id": "CLASS-分类总览-1",
+        "status": "self_reported",
+        "source_ids": [
+          "DEMO-SOURCE-WEAVE"
+        ]
+      }
+    ],
+    "resourceMounts": [],
+    "opcSelection": {
+      "subject_ids": [
+        "DEMO-SUBJECT-LENS",
+        "DEMO-SUBJECT-SONG",
+        "DEMO-SUBJECT-UNLOCATED"
+      ]
+    }
+  },
+  "modePolicy": {
+    "formal_statuses": [
+      "reported",
+      "self_reported",
+      "official_terms",
+      "procurement_award"
+    ],
+    "candidate_statuses": [
+      "unverified"
+    ]
+  },
+  "communityHierarchy": [],
+  "archive": {
+    "catalogue": {
+      "DEMO-BIZ-MECHANISM": {
+        "synthetic": true,
+        "id": "DEMO-BIZ-MECHANISM",
+        "kind": "business",
+        "label": "分账机制（示意）",
+        "summary": "计算口径和结算字段示意，不代表任何平台条款。",
+        "source_ids": [
+          "DEMO-SOURCE-MECHANISM"
+        ]
+      }
+    },
+    "canonical_refs": {},
+    "cases_by_id": {}
+  },
+  "legacyNavAliases": {},
+  "tourConfig": {
+    "community": {
+      "business_id": "DEMO-BIZ-LENS",
+      "path": [
+        {
+          "kind": "classification",
+          "id": "V3-SUP-COMM"
+        },
+        {
+          "kind": "classification",
+          "id": "V3-GOV"
+        },
+        {
+          "kind": "community",
+          "id": "DEMO-COMMUNITY-ORBIT"
+        }
+      ],
+      "relation_id": "DEMO-LINK-LENS",
+      "subject_id": "DEMO-SUBJECT-LENS"
+    },
+    "fees": {
+      "examples": [
+        [
+          "DEMO-BIZ-WEAVE"
+        ],
+        [
+          "DEMO-BIZ-LENS"
+        ],
+        [
+          "DEMO-BIZ-SONG"
+        ]
+      ],
+      "mechanism_id": "DEMO-BIZ-MECHANISM",
+      "modes": [
+        "CLASS-分类总览-1",
+        "CLASS-分类总览-2",
+        "CLASS-分类总览-3"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+/* Only true industrial ribbons and their five controls. No planet, background,
+   dashboard, toolbar or tour selectors; no filter or continuous animation. */
+.v33 .track-layer.band-material{opacity:1}
+.v33 .track-layer.band-material[data-band-state=muted]{opacity:.64}
+.v33 .band-material [data-part=envelope]{fill-opacity:.28}
+.v33 .band-material [data-part=feather]{stroke-opacity:.085}
+.v33 .band-material [data-part=surface]{stroke-opacity:.28}
+.v33 .band-material [data-part=full]{stroke-opacity:.12}
+.v33 .band-material path{transition:none}
+.v33 .band-material[data-band-state=active] [data-part=envelope]{fill-opacity:.44}
+.v33 .band-material[data-band-state=active] [data-part=feather]{stroke-opacity:.14}
+.v33 .band-material[data-band-state=active] [data-part=surface]{stroke-opacity:.5}
+.v33 .band-material[data-band-state=active] [data-part=full]{stroke-opacity:.2}
+.v33 .horizontal-layer-labels>[data-band-state=active] rect{stroke:var(--band-light);stroke-opacity:1;stroke-width:1.6}

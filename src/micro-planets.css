@@ -1,0 +1,4 @@
+/* Pixel-scale spherical body plus a shared, bounded reflection arc. The scene
+   still owns radius, center, opacity and interaction; no outer glow or filter. */
+.v33 .micro-sphere{stroke:url(#planet-rim);stroke-width:2.8;stroke-opacity:.86}
+.v33 .micro-relief{pointer-events:none}

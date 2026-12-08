@@ -1,0 +1,95 @@
+{
+  "schema": "agentfin.documentation-media.v1",
+  "assets": [
+    {
+      "path": "docs/diagrams/agent-workflow.svg",
+      "sha256": "e7ae6f2b4921f708ccb220c3e49a17e3b74ffb6e41714827c27c7d3f247bf281",
+      "bytes": 7522,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "docs/diagrams/embedded-finance.svg",
+      "sha256": "0432c6da183629b5b30fac1d929cdecdc00dc5af8a0d6e44a8343730efd1dcff",
+      "bytes": 9238,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "docs/diagrams/embedded-finance.zh-CN.svg",
+      "sha256": "a3e80831c90b6b86fead0a3969879047fabb9c1e991824edfa5eeb1b6be1de45",
+      "bytes": 9149,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "docs/diagrams/proactive-client-development.svg",
+      "sha256": "79f6b4341b007be2ad735766ec47b4c2b2d0fd93d43fd0478a1e6c04f9075710",
+      "bytes": 6602,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "docs/diagrams/proactive-client-development.zh-CN.svg",
+      "sha256": "9d43269277dd0b2325b0489056b32d02e0fe21fa67c9483e106f8f491b9d37f7",
+      "bytes": 6501,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "docs/diagrams/system-architecture.svg",
+      "sha256": "88618c0eabdc6d5b4b8af6befe8579a55ff449addcbcd0231d2c8a2222089d92",
+      "bytes": 8549,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "docs/diagrams/technology-lifecycle.svg",
+      "sha256": "031d43634657fad44e9adb3cde9b33cb3343e93544ee5514ea911c5581fc1497",
+      "bytes": 8767,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "docs/diagrams/technology-lifecycle.zh-CN.svg",
+      "sha256": "a5dd8e8729c03b82d7e0cf6f978a494413a9c08a08c327a9fdc50b8f4dd1173a",
+      "bytes": 8764,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "docs/showcase/02-manufacturing-detail.png",
+      "sha256": "a0064c54e4c337968380874e6f2021376ab61fd5517b98e7b1ca71a2ad69f500",
+      "bytes": 1017437,
+      "media_type": "image/png"
+    },
+    {
+      "path": "docs/showcase/03-enterprise-library.png",
+      "sha256": "29afeb03de810f7d2d1fa18c2d939d8be8bdfaec510fc99fddc1131af08663b8",
+      "bytes": 479717,
+      "media_type": "image/png"
+    },
+    {
+      "path": "docs/showcase/04-customer-discovery.png",
+      "sha256": "9af15574fc8e60d83f6d4f7929ed8a651321623afe19dca1996883901acdb154",
+      "bytes": 517599,
+      "media_type": "image/png"
+    },
+    {
+      "path": "docs/showcase/05-operating-assistant.png",
+      "sha256": "b327b52860e23d175a820e5618c86e0297adcd457a1c44f39880c63949804885",
+      "bytes": 484117,
+      "media_type": "image/png"
+    },
+    {
+      "path": "docs/showcase/08-report-b-page-1.png",
+      "sha256": "6663a33991a8a45ee09c04b964adc9a6ff41c9e7bc578e21269030e314fc7a36",
+      "bytes": 232939,
+      "media_type": "image/png"
+    },
+    {
+      "path": "docs/showcase/09-report-b-page-2.png",
+      "sha256": "4fd4b349b8fc7aef6d0950bd18e7e42ee18191e16991aa31586e71d74223165a",
+      "bytes": 180269,
+      "media_type": "image/png"
+    },
+    {
+      "path": "docs/showcase/10-report-delivery.png",
+      "sha256": "c7e8307d381a42195cbb749d415b357b9e7ac6192dfd366b4aa6b672187b9f83",
+      "bytes": 559466,
+      "media_type": "image/png"
+    }
+  ]
+}

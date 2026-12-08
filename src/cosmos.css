@@ -1,0 +1,31 @@
+/* The static sky is composited independently of graph paints. */
+.v33{background:#04070d}
+.cosmic-background{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;contain:strict;transform:translateZ(0)}
+.v33 .star-label text{stroke:#03070bc9;stroke-width:1.35;stroke-linejoin:round}
+.v33 .star-node:hover .sphere{stroke:#d8e7ed;stroke-width:2.2}
+.v33 .star-node.selected .sphere{stroke:#dfedf4;stroke-width:2.8}
+.v33 .micro-sphere{stroke:#c8dbe5;stroke-width:1;stroke-opacity:.25}
+.v33 .track-layer{transition:opacity 180ms ease}
+.v33 .scene-caption{animation:scene-caption-arrive 460ms cubic-bezier(.2,.7,.25,1) both}
+.v33 .scene-caption>text:first-child{fill:#d9e4e9}
+.v33 .scene-caption .scene-subcaption{fill:#95a6b6}
+@keyframes scene-caption-arrive{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+/* Machined controls. Scope excludes tours and every full-size business dialog.
+   Existing sizes, padding, radii and positions stay in the layout stylesheet. */
+.v33 .top-tools>button{background:linear-gradient(113deg,#c2d7df10,transparent 52%,#adcbd608 78%),linear-gradient(180deg,#263f4cd1,#172c39e0 29%,#101f2ceb 79%,#091622f2);border-color:#76909e70;border-top-color:#b9d3dc9c;border-bottom-color:#040d16e6;color:#d9e7ee;box-shadow:inset 0 1px #eaf7fc30,inset 0 -1px #01070b99,0 1px 2px #0008;text-shadow:0 1px #01080db3}
+.v33 .top-tools>button:hover:not(:disabled){background:linear-gradient(113deg,#d4ecf21c,transparent 52%,#bfdde510 78%),linear-gradient(180deg,#355261db,#213d4be8 29%,#172f3ef0);border-color:#abc5d1a6;border-top-color:#e5f4f8bf;color:#f1f8fb;box-shadow:inset 0 1px #f5fcff4d,inset 0 -1px #02080d9e,0 1px 2px #0008}
+.v33 .top-tools>button:active:not(:disabled){background:linear-gradient(180deg,#0a1824ed,#19333fe8);border-top-color:#030b11;border-bottom-color:#b7cdd452;box-shadow:inset 0 2px 3px #010609b3,inset 0 -1px #d1e3e51f}
+.v33 .top-tools button:focus-visible{outline:2px solid #c5dfe9;outline-offset:2px}
+.v33 .top-tools button:disabled{opacity:.48;background:#101d28b8;border-color:#59717e61;border-top-color:#8aa5b359;box-shadow:inset 0 1px #c9dde00c;color:#a5b6bf;text-shadow:none;cursor:default}
+.v33 .top-tools .density-control{background:linear-gradient(113deg,#bed3dc0a,transparent 48%),linear-gradient(180deg,#233c48bd,#101f2ade);border-color:#7895a273;border-top-color:#bdd1d987;border-bottom-color:#030c15d9;box-shadow:inset 0 1px #dfedf52b,inset 0 -1px #01070ab3,0 1px 2px #0007}
+.v33 .top-tools .density-control button{background:transparent;box-shadow:none;border-color:transparent;color:#d7e6ed;text-shadow:0 1px #01080db3}
+.v33 .top-tools .density-control button:hover:not(:disabled){background:linear-gradient(180deg,#9bbfce21,#223d4b40)!important;box-shadow:inset 0 1px #dceef41f,inset 0 -1px #0005;color:#f4fafc}
+.v33 .top-tools .density-control button:active:not(:disabled){background:#071723a6!important;box-shadow:inset 0 2px 3px #01060b80;color:#e2eef3}
+.v33 .top-tools .density-control button:disabled{color:#a5b6bf;box-shadow:none}
+.v33 .top-tools .density-control output{color:#b7cbd5}
+.v33 .guide-tags button{background:#101b24de;border-color:#92aab44a;color:#c5d5dd;box-shadow:inset 0 1px #d6e9ee06}
+.v33 .guide-tags button:hover,.v33 .guide-tags button[aria-pressed=true]{background:#24363f;border-color:#a2c9d388;color:#eff8fa}
+.v33 .breadcrumbs{background:#0b121ac7;border-color:#71879638}
+.v33 .breadcrumbs button[aria-current=page]{background:#27384480}
+.v33 .canvas-shortcuts{color:#93a2b0}
+@media(prefers-reduced-motion:reduce){.v33 .track-layer{transition:none}.v33 .scene-caption{animation:none}}

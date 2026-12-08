@@ -1,0 +1,49 @@
+{
+  "schema": "agentfin.original-cosmos.v1",
+  "assets": [
+    {
+      "path": "src/assets/cosmos/deep-space-20261128.webp",
+      "sha256": "581875fe764c0a076d4e013895cf0ff10e6e82bb8d501609fe8ef109286290de",
+      "media_type": "image/webp",
+      "origin": "Original image generated for AgentFin Atlas using the built-in imagegen tool on 2026-11-28. No input reference images or third-party assets.",
+      "processing": "Format conversion to WebP quality 84 only, same dimensions, no crop or artistic editing.",
+      "width": 1672,
+      "height": 941,
+      "bytes": 61160,
+      "license_scope": "Owner authorization 2026-12-07: public Atlas project display and redistribution with its source and embedded artifacts. Separate from the program license and any trademark grant."
+    },
+    {
+      "path": "src/assets/cosmos/mineral-20261128.webp",
+      "sha256": "77f3dbf2246c898d08c2149db93f06e302422338c3ac407937738e25faa89ce9",
+      "media_type": "image/webp",
+      "origin": "Original mineral texture generated for AgentFin Atlas with the built-in imagegen tool on 2026-11-28, no reference images or third-party materials.",
+      "processing": "Uniform downscale to 512 x 512 and WebP quality 82 for small shared surface material; no crop or artistic edits.",
+      "width": 512,
+      "height": 512,
+      "bytes": 25080,
+      "license_scope": "Owner authorization 2026-12-07: public Atlas project display and redistribution with its source and embedded artifacts. Separate from the program license and any trademark grant."
+    },
+    {
+      "path": "src/assets/cosmos/overview-sky-20261203.webp",
+      "sha256": "cc51c81f6c7854aa1eeb77197cfb9b87fc99d24f01f17a072cdb1eaf86cea289",
+      "media_type": "image/webp",
+      "origin": "Original procedural illustration by Codex for AgentFin Atlas, 2026-12-03. No reference pixels, maps or third-party images.",
+      "processing": "Deterministic NumPy and Pillow gradients, warped procedural noise and stars, encoded as WebP quality 88. Reproduction script in the ignored Round 7A review folder.",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 43272,
+      "license_scope": "Owner authorization 2026-12-07: public Atlas project display and redistribution with its source and embedded artifacts. Separate from the program license and any trademark grant."
+    },
+    {
+      "path": "src/assets/cosmos/overview-planet-20261203.webp",
+      "media_type": "image/webp",
+      "origin": "Original directional globe by Codex for AgentFin Atlas, 2026-12-03. Uses the existing Atlas mineral texture as relief, no map or third-party images.",
+      "processing": "Baked spherical projection, limb scattering and illumination, encoded in WebP quality 93. Reproduction script in the ignored Round 7A review folder.",
+      "width": 384,
+      "height": 384,
+      "license_scope": "Owner authorization 2026-12-07: public Atlas project display and redistribution with its source and embedded artifacts. Separate from the program license and any trademark grant.",
+      "bytes": 19156,
+      "sha256": "dcc67caf85d645c5f158f3e97b08c8c5cb4a527539f6c5b69fb59fe42b276246"
+    }
+  ]
+}

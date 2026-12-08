@@ -1,0 +1,13 @@
+{
+  "schema": "agentfin.approved-assets.v1",
+  "assets": [
+    {
+      "path": "src/assets/brand/tech-finance.png",
+      "sha256": "b5392324f5b0e3f5567d1fdbb78be8c37008776c6bb27f19ac139d2258c74e24",
+      "media_type": "image/png",
+      "label": "科创金融",
+      "provenance": "User-provided original transparent PNG, expressly approved for this project on 2026-11-27.",
+      "license_scope": "Owner authorization 2026-12-07: public Atlas project display and redistribution with its source and embedded artifacts. Separate from the program license and any trademark grant."
+    }
+  ]
+}

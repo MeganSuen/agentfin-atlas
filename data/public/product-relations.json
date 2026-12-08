@@ -1,0 +1,19 @@
+[
+  {
+    "synthetic": true,
+    "id": "DEMO-PRODUCT-RELATION-1",
+    "from_ref": {
+      "kind": "product",
+      "id": "DEMO-PRODUCT-WORK-20"
+    },
+    "to_ref": {
+      "kind": "product",
+      "id": "DEMO-PRODUCT-WEAVE"
+    },
+    "relation": "variant_of",
+    "status": "public_documented",
+    "source_ids": [
+      "DEMO-SOURCE-WEAVE"
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+.v33{
+ --atlas-type:#eff6ff;
+ --atlas-control:linear-gradient(180deg,#226dae,#0c3a70 36%,#08264b);
+ --atlas-guide-bottom:clamp(29px,4.8vh,52px);
+}
+.v33[data-root-overview=true]{background:#020d22}
+.overview-sky{display:block;object-fit:cover;object-position:56% center}
+.v33[data-root-overview] .header{left:3.1%;right:1.4%;top:2.8%;align-items:flex-start}
+.v33[data-root-overview] .identity{gap:18px}
+/* Preserve the original ink's right midpoint, including the image's existing 1.05 scale. */
+.v33[data-root-overview] .atlas-wordmark{transform:scale(1.2);transform-origin:104.3% 47.7%}
+.v33[data-root-overview] .title-decoration h1{color:var(--atlas-type);text-shadow:0 2px 4px #020d22}
+.v33 .title-en{display:block;margin-top:1px;color:#c1d6eb;font:400 12px/1.12 system-ui,sans-serif;letter-spacing:3px}
+.v33[data-root-overview] .title-decoration{padding-right:15px}
+.v33 .brand-orbit{
+ position:absolute;left:-18%;top:5px;width:132%;height:72px;pointer-events:none;overflow:visible;
+}
+.v33[data-root-overview] .title-decoration i{
+ right:-24px;top:14px;width:5px;height:5px;background:#ffdda0;
+ box-shadow:0 0 5px 2px #fff1c488,0 0 11px 3px #e8bf7277;
+}
+.v33[data-root-overview=true] .breadcrumbs{
+ left:2.7%;top:13.8%;padding:4px 11px;
+}
+.v33[data-root-overview] .breadcrumbs{background:#04152eeb;border-color:#86aec65a}
+.v33[data-root-overview] .breadcrumbs button:disabled{opacity:1;color:#d2e4f6}
+.v33 .breadcrumbs button[aria-current=page]{background:#0d3152eb;border-color:#86aec65a}
+.v33 .scene-caption>text:first-child{fill:var(--atlas-type)}
+.v33 .scene-caption .scene-subcaption{fill:#c1d6eb}
+.v33 .top-tools{gap:10px}
+.v33 .top-tools button{
+ display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;height:38px;
+ color:var(--atlas-type);text-shadow:0 1px #020d22;transition:border-color 130ms,box-shadow 130ms;
+}
+.v33 .top-tools>button{
+ border:1px solid #78add580;border-radius:9px;padding:0 13px;
+ background:linear-gradient(#1a568b,#0a2c50 52%,#08264b);box-shadow:inset 0 1px #bce7ff44;
+}
+.v33 .top-tools .return-root{
+ border-color:#eac583;box-shadow:inset 0 1px #ffdda06b,0 0 5px #eac58353;
+}
+.v33 .top-tools>button:hover:not(:disabled){border-color:#c0e5ff;box-shadow:inset 0 0 7px #68cbf548}
+.v33 .top-tools>button:active:not(:disabled){background:#08264b;box-shadow:inset 0 2px 5px #020d22b3}
+.v33 .top-tools button:focus-visible,.v33 .guide-tags button:focus-visible{outline:2px solid #c0e5ff;outline-offset:2px}
+.v33 .top-tools button:disabled{opacity:.52;color:#afc5d9;cursor:default}
+.v33 .top-tools .density-control{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:clamp(130px,10vw,170px);
+ height:38px;margin-left:clamp(3px,1.9vw,32px);padding:0 3px;border-radius:999px;
+ background:linear-gradient(#143b66,#061d39);border:1px solid #78add580;box-shadow:inset 0 1px #bbdaf04d;
+}
+.v33 .top-tools .density-control button{height:34px;padding:0 3px;border-radius:999px}
+.v33 .top-tools .density-control button:hover:not(:disabled){background:#518bc04a!important}
+.v33 .top-tools .density-control button:active:not(:disabled){background:#04152e!important}
+.v33 .guide-tags{
+ left:auto;right:1.5%;bottom:var(--atlas-guide-bottom);gap:clamp(8px,.8vw,14px);
+ width:min(47.5vw,922px);justify-content:flex-end;
+}
+.v33 .guide-tags button{
+ display:inline-flex;align-items:center;justify-content:center;gap:9px;flex:1 0 auto;
+ height:42px;padding:0 clamp(10px,1vw,16px);border:1px solid #8bbfe882;border-radius:999px;
+ color:var(--atlas-type);font-size:clamp(12px,.89vw,15px);white-space:nowrap;
+ background:radial-gradient(ellipse at 17% -15%,#79cbff30,transparent 58%),linear-gradient(180deg,#0d3152eb,#051930f0);
+ box-shadow:inset 0 1px #c0e5ff38,0 3px 6px #020d225c;transition:border-color 130ms,box-shadow 130ms;
+}
+.v33 .guide-tags button svg{flex:none}
+.v33 .guide-tags button:hover,.v33 .guide-tags button[aria-pressed=true]{border-color:#66bbf2;box-shadow:inset 0 0 12px #66bbf232}
+.v33 .guide-tags button[aria-pressed=true]{background:linear-gradient(#1c5484,#103556)}
+.v33 .canvas-shortcuts{right:1.65%;bottom:clamp(7px,1.8vh,20px);color:#afc5d9}
+.v33[data-root-overview=true] .tour-caption{
+ left:auto;right:1.5%;bottom:calc(var(--atlas-guide-bottom) + 52px)
+}
+.v33[data-root-overview] .band-material[data-band-state=muted]{opacity:.45}
+.v33[data-root-overview] .band-material[data-band-state=active] [data-part=ribbon]{stroke-width:2.15}
+.v33[data-root-overview] .band-material[data-band-state=active] [data-part=luster]{stroke-opacity:1}
+.v33[data-root-overview] .band-material [data-part=luster]{stroke-opacity:.72}
+.v33[data-root-overview] .band-material[data-band-state=active] use:first-of-type{opacity:.44;stroke-width:8.5}
+.v33[data-root-overview] .dome-shell{animation:none}
+.overview-bubble-film{
+ transform-box:fill-box;transform-origin:center;
+ animation:overview-bubble-open 230ms cubic-bezier(.18,.72,.29,1) both;
+}
+@keyframes overview-bubble-open{
+ from{opacity:.12;transform:scale(.86)}
+ to{opacity:1;transform:scale(1)}
+}
+@media(prefers-reduced-motion:reduce){.overview-bubble-film{animation:none}}
+@media(max-width:1390px){
+ .v33 .top-tools{gap:7px}
+ .v33 .top-tools .density-control{margin-left:9px}
+ .v33 .guide-tags{width:max-content}
+ .v33 .guide-tags button{height:38px}
+}
+@media(max-width:880px){
+ .v33 .guide-tags{width:min(96vw,560px);flex-wrap:wrap;gap:6px;right:12px}
+ .v33 .guide-tags button{flex:0 0 auto;height:32px;padding-inline:9px;gap:6px}
+ .v33 .guide-tags button svg{width:16px;height:16px}
+ .v33 .top-tools .density-control{margin-left:0}
+ .v33 .top-tools>button{padding:0 7px;gap:4px}
+ .v33 .top-tools .density-control{width:108px}
+}
+@media(max-width:650px){
+ .v33 .header,.v33[data-root-overview=true] .header{display:grid;top:12px;left:12px;right:12px;gap:8px}
+ .v33 .identity img{width:120px}
+ .v33[data-root-overview] .title-decoration h1{font-size:21px}
+ .v33 .title-en{font-size:11px}
+ .v33 .top-tools{justify-self:end}
+ .v33 .top-tools button,.v33 .top-tools .density-control{height:32px}
+ .v33 .top-tools .density-control button{height:29px}
+ .v33[data-root-overview] .breadcrumbs{top:107px}
+}
+@media(prefers-reduced-motion:reduce){.v33 :is(.top-tools,.guide-tags) button{transition:none}}

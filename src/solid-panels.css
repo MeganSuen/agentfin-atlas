@@ -1,0 +1,58 @@
+/* Solid work surfaces in the existing floating instruments' material family.
+   Paint only: no dimensions, typography metrics, padding or layout changes. */
+.v33 .directory.panel,.v33 .business-card.panel{
+ background-color:#0a1924;
+ background-image:linear-gradient(112deg,#d0e7ee09,transparent 28%,transparent 65%,#9dbdca06 82%,transparent),linear-gradient(180deg,#112632,#0a1924 150px);
+ border-color:#57717e;border-top-color:#adc6d0;border-left-color:#7d9ca8;border-right-color:#344d5a;border-bottom-color:#203440;border-radius:8px;
+ box-shadow:0 20px 52px -12px #000c,0 2px 5px #0009,inset 0 1px #e3f3f52b,inset 1px 0 #b0d1dc0c,inset 0 -1px #01080dc7;
+ color:#d6e5ed;backdrop-filter:none;scrollbar-color:#55737f #091722}
+.v33 .directory.panel .panel-head{
+ background:linear-gradient(108deg,#9fc4d414,transparent 52%,#c3d5db07);
+ box-shadow:0 1px #8faab63d,inset 0 1px #d7e7ec14}
+.v33 .directory.panel .panel-head h2,.v33 .business-card.panel .card-copy h2{color:#e2edf2;text-shadow:0 1px 2px #01090be6}
+.v33 .business-card.panel .card-copy>.overline{color:#a9c4d0;background:linear-gradient(100deg,#a4c6d20d,transparent 78%);text-shadow:0 1px #020a11}
+.v33 .business-card.panel .card-section{border-top-color:#7593a13b}
+.v33 .business-card.panel .card-section h3{color:#a7c4cf}
+.v33 .business-card.panel .source-drawer{background:#091722;border-top-color:#728e9d52}
+.v33 .business-card.panel .source-drawer article,.v33 .business-card.panel article{border-top-color:#66808f38}
+.v33 .directory.panel .directory-row,.v33 .directory.panel .discovery-row{border-top-color:#6b87943d}
+.v33 .directory.panel .directory-row:hover{background:linear-gradient(100deg,#29445180,#172e3b38)!important}
+.v33 .directory.panel .directory-row strong,.v33 .directory.panel .discovery-row h3{color:#dceaf0}
+.v33 .directory.panel .directory-row p,.v33 .directory.panel .discovery-row p{color:#b0c5d1}
+.v33 .directory.panel .directory-row .location-basis,.v33 .directory.panel .discovery-location{color:#9fb8c5}
+.v33 .directory.panel .filter-count,.v33 .directory.panel .directory-pagination{color:#a7c0cc}
+
+/* Inset fields and solid popovers: no scenery or blur behind dense text. */
+.v33 .directory.panel :is(input,select,.geo-trigger),.v33 .business-card.panel .assistant-inputs :is(select,textarea,input:not([type=radio]):not([type=checkbox])){
+ background:#0a1925;color:#dceaf1;border-color:#5c788955;box-shadow:inset 0 1px 3px #01090d99,0 1px #bdced60c;color-scheme:dark}
+.v33 .directory.panel select option,.v33 .business-card.panel .assistant-inputs select option{background:#102530;color:#dfedf3}
+.v33 .directory.panel :is(input,select,.geo-trigger):focus-visible,.v33 .business-card.panel .assistant-inputs :is(select,textarea,input):focus-visible{outline:2px solid #adcddc;outline-offset:2px;border-color:#b5ced8}
+.v33 .directory.panel :is(.geo-popup,.industry-popup){background:#0d202c;border-color:#6f8b99;border-top-color:#b0c8d3;box-shadow:0 12px 30px #0009,inset 0 1px #dbebf222;backdrop-filter:none}
+.v33 .directory.panel :is(.geo-popup-head,.industry-popup-head){background:#142b37;border-bottom-color:#6f8b9947;color:#c5d9e3}
+.v33 .directory.panel .geo-tree-row:hover{background:#24414f}
+
+/* Physical controls. Result rows and the small floating instruments are excluded. */
+.v33 .directory.panel :is(.panel-head>button,.entry-tabs>button,.directory-pagination>button,.discovery-row-heading>button,.geo-popup-head>button,.industry-popup-head>button),
+.v33 .business-card.panel :is(.card-close,.assistant-examples>button,.card-copy>button,.card-section button,.source-drawer button,button[data-product-ref],button[data-business-ref],button[data-owner-ref]){
+ background:linear-gradient(111deg,#b3d3df17,transparent 38%,#c2d6dc0c 77%,transparent),linear-gradient(180deg,#2c4856,#1a3240 24%,#132936 75%,#0b1c28);
+ border-color:#7c99a680;border-top-color:#bcd2dbb3;border-bottom-color:#040d16;
+ box-shadow:inset 0 1px #e2f2f740,inset 1px 0 #b6d1da12,inset 0 -1px #02080dba,0 1px 2px #0009;color:#e2eef4;text-shadow:0 1px #020a10}
+.v33 .directory.panel :is(.panel-head>button,.entry-tabs>button,.directory-pagination>button,.discovery-row-heading>button,.geo-popup-head>button,.industry-popup-head>button):hover:not(:disabled),
+.v33 .business-card.panel :is(.card-close,.assistant-examples>button,.card-copy>button,.card-section button,.source-drawer button,button[data-product-ref],button[data-business-ref],button[data-owner-ref]):hover:not(:disabled){
+ background:linear-gradient(110deg,#bddce51f,transparent 46%),linear-gradient(180deg,#375765,#223f4e 26%,#18323f);border-color:#a7c4cf;border-top-color:#d8edf3;color:#f0f8fb}
+.v33 .directory.panel :is(.panel-head>button,.entry-tabs>button,.directory-pagination>button,.discovery-row-heading>button,.geo-popup-head>button,.industry-popup-head>button):active:not(:disabled),
+.v33 .business-card.panel :is(.card-close,.assistant-examples>button,.card-copy>button,.card-section button,.source-drawer button,button[data-product-ref],button[data-business-ref],button[data-owner-ref]):active:not(:disabled){
+ background:linear-gradient(180deg,#081824,#1a3442);border-top-color:#020a10;border-bottom-color:#8baab7;box-shadow:inset 0 2px 4px #01080db3,inset 0 -1px #c3dce52b;color:#d7e7ef}
+.v33 .directory.panel .entry-tabs>button[aria-pressed=true]{background:linear-gradient(180deg,#385563,#203c4b);border-color:#afc9d4;box-shadow:inset 0 1px #e6f4f947,inset 0 -2px #a8c6d780,0 1px 2px #0008;color:#f0f8fb}
+.v33 :is(.directory.panel,.business-card.panel) button:focus-visible{outline:2px solid #bfdbe7;outline-offset:2px}
+.v33 :is(.directory.panel,.business-card.panel) button:disabled{background:#11232e;border-color:#455c69;box-shadow:inset 0 1px #b7cbd010;color:#8ba0ae;text-shadow:none}
+.v33 :is(.directory.panel,.business-card.panel) a{color:#a8d3e4}
+
+/* Opaque reader frame; the two original A4 paper pages remain unchanged. */
+.assistant-report-view{background-color:#08151f;background-image:linear-gradient(112deg,#b8d6df06,transparent 42%),linear-gradient(180deg,#142a35,#08151f 160px);box-shadow:inset 0 1px #aec7d04d}
+.assistant-report-view .demo-report-close{background:linear-gradient(112deg,#c1dae314,transparent 55%),linear-gradient(180deg,#33505f,#1a3443 29%,#0d2130)!important;border-color:#96b2c0;border-top-color:#d0e5ed;border-bottom-color:#020b12;box-shadow:inset 0 1px #e2f3f74d,inset 0 -1px #000b,0 2px 4px #0009;text-shadow:0 1px #020a10}
+.assistant-report-view .demo-report-close:hover{background:linear-gradient(180deg,#3b6070,#1f3d50)!important;border-color:#c9e1e9}
+.assistant-report-view .demo-report-close:active{background:#102735!important;box-shadow:inset 0 2px 4px #01080dc7}
+.assistant-report-view .demo-report-close:focus-visible{outline:2px solid #c1dce9;outline-offset:2px}
+.v33 .image-lightbox{background:#08151f}
+.v33 .image-lightbox>button{background:linear-gradient(180deg,#2c4856,#102633);border-color:#9ab4c1;color:#e4f0f5;box-shadow:inset 0 1px #e5f4f940,0 2px 3px #0009}

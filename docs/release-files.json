@@ -1,0 +1,1115 @@
+{
+  "schema": "agentfin.release-review.v1",
+  "stage": "PRIVATE_PRERELEASE_AWAITING_SHOWCASE_MAP",
+  "paths": [
+    {
+      "path": ".env.example",
+      "bytes": 598,
+      "sha256": "a5e54f5bfc202857342c0b8d79cbe41d40e6c74e6f4931b350cde6531da5942e",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 331,
+      "sha256": "6a9769d10ba6e2305d692e0efdc14d3f610ba25f06c622aa00d62a0786578a2c",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 446,
+      "sha256": "490d5c0303a199f62d21a2b3830162e533e348ae6f53081a7242c54e29d9db05",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11168,
+      "sha256": "03042df6fc79e5d132294a8e37bd68c0015f57b32dad0ad9c4fc664949d0be95",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "bytes": 9602,
+      "sha256": "dbe03da6c3496d2b9bd7228b6385b75db9731af25266e6d19d72961dde93d459",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "assets/approved-assets.json",
+      "bytes": 594,
+      "sha256": "4a6e90461df1e9db9c58fa4a46f5a3ec7a6917358bfd0b317a5ac23aa5f4144b",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "assets/documentation-media.json",
+      "bytes": 3225,
+      "sha256": "cb3a1cda886a2ce1f7781f31a8d373ac8b473ca8dbde7bee24e8998cf149dca4",
+      "mode": "100644",
+      "decision": "展示资产路径、媒体类型、字节数、SHA-256"
+    },
+    {
+      "path": "assets/original-cosmos.json",
+      "bytes": 3146,
+      "sha256": "192b51d632baade81d875e165a5967741d98db9ae776ad4855222b17ca6139e2",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "data/public/atlas.json",
+      "bytes": 97465,
+      "sha256": "961d60b271da80f65149897b609a72b14b5e28ebe7d3b26024fa5619a49e70b9",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "data/public/product-relations.json",
+      "bytes": 355,
+      "sha256": "385999ea6c0b9ee8859415d01fbde258e6db48549329b7633ce6a2a3a60d7e5a",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 7692,
+      "sha256": "f26e349722eacb21706de18e0befeff649f437d32c88a35f8a22f01ff7a03c94",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/ARCHITECTURE.zh-CN.md",
+      "bytes": 6683,
+      "sha256": "656d3d6599f818100db35fba97c49be8ab908d068c9d987c34d2f2505ade5b5d",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/ASSET-LICENSES.md",
+      "bytes": 1135,
+      "sha256": "cd1dc3e697a944ced59a9eb5f4a6a35c7a137a35d5c5217b433edb786ca56470",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "docs/BROWSER_LICENSES.md",
+      "bytes": 5890,
+      "sha256": "3247992aa3a3da659c64404945aa14e42580863df1a154a2fc833f88ce4910a1",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "docs/DATA_AND_ASSETS.md",
+      "bytes": 2386,
+      "sha256": "46979acf9db55c6aca3195fc706029aa4296daf04d32ba114941a5235d997b75",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "docs/DEVELOPMENT.md",
+      "bytes": 9381,
+      "sha256": "598046e48c9004bc6e0259edb8de4587c29f7831c57b5d66d1a16742cc7a31b6",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "docs/DISCOVERY_AND_METRICS.md",
+      "bytes": 925,
+      "sha256": "90861c4b83ae09c5a2a9a818539db2f47824e2a7fd8f128c9604c899fd2e24d2",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "docs/LICENSING.md",
+      "bytes": 1357,
+      "sha256": "cf85b3cd29323139641399d1f758cb13ed93fc044dcad877c428d7c9a158afa5",
+      "mode": "100644",
+      "decision": "记录定稿文档与展示资产的权利范围"
+    },
+    {
+      "path": "docs/SHOWCASE.md",
+      "bytes": 1523,
+      "sha256": "0714eb3da27c2b28648758a7ad09b181350c2c4eed9d1b3d5601fe80ce4581c4",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/SHOWCASE.zh-CN.md",
+      "bytes": 1372,
+      "sha256": "da2fde0719756182d94bacad2ec299d7a80c83052a5be1ff4632e450470ed16e",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/TECHNOLOGY_FINANCE.md",
+      "bytes": 16134,
+      "sha256": "ba86693af498ff14516578983ec2a0381b7e2842c93bdee44a15380eefeee725",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/TECHNOLOGY_FINANCE.zh-CN.md",
+      "bytes": 15652,
+      "sha256": "190d3764153981bd0ca516acd9abcc2bd163bfbcb5225fb4d27834295a244644",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/THIRD_PARTY_NOTICES.md",
+      "bytes": 8366,
+      "sha256": "e127de585ba81e4aa03dffc523f84c4e96d0ecd720e0d57feb65b53262d5dffb",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "docs/VISUAL_DIRECTION.md",
+      "bytes": 545,
+      "sha256": "6c69c98a0ebfc4ba37b05e53fd34234d4c9961bce41d3ecf74aa2c707d0b4e3e",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "docs/diagrams/agent-workflow.svg",
+      "bytes": 7522,
+      "sha256": "e7ae6f2b4921f708ccb220c3e49a17e3b74ffb6e41714827c27c7d3f247bf281",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/diagrams/embedded-finance.svg",
+      "bytes": 9238,
+      "sha256": "0432c6da183629b5b30fac1d929cdecdc00dc5af8a0d6e44a8343730efd1dcff",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/diagrams/embedded-finance.zh-CN.svg",
+      "bytes": 9149,
+      "sha256": "a3e80831c90b6b86fead0a3969879047fabb9c1e991824edfa5eeb1b6be1de45",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/diagrams/proactive-client-development.svg",
+      "bytes": 6602,
+      "sha256": "79f6b4341b007be2ad735766ec47b4c2b2d0fd93d43fd0478a1e6c04f9075710",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/diagrams/proactive-client-development.zh-CN.svg",
+      "bytes": 6501,
+      "sha256": "9d43269277dd0b2325b0489056b32d02e0fe21fa67c9483e106f8f491b9d37f7",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/diagrams/system-architecture.svg",
+      "bytes": 8549,
+      "sha256": "88618c0eabdc6d5b4b8af6befe8579a55ff449addcbcd0231d2c8a2222089d92",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/diagrams/technology-lifecycle.svg",
+      "bytes": 8767,
+      "sha256": "031d43634657fad44e9adb3cde9b33cb3343e93544ee5514ea911c5581fc1497",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/diagrams/technology-lifecycle.zh-CN.svg",
+      "bytes": 8764,
+      "sha256": "a5dd8e8729c03b82d7e0cf6f978a494413a9c08a08c327a9fdc50b8f4dd1173a",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；业主批准项目公开文档"
+    },
+    {
+      "path": "docs/release-files.json",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "docs/showcase/02-manufacturing-detail.png",
+      "bytes": 1017437,
+      "sha256": "a0064c54e4c337968380874e6f2021376ab61fd5517b98e7b1ca71a2ad69f500",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；合成产品展示，限文档使用"
+    },
+    {
+      "path": "docs/showcase/03-enterprise-library.png",
+      "bytes": 479717,
+      "sha256": "29afeb03de810f7d2d1fa18c2d939d8be8bdfaec510fc99fddc1131af08663b8",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；合成产品展示，限文档使用"
+    },
+    {
+      "path": "docs/showcase/04-customer-discovery.png",
+      "bytes": 517599,
+      "sha256": "9af15574fc8e60d83f6d4f7929ed8a651321623afe19dca1996883901acdb154",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；合成产品展示，限文档使用"
+    },
+    {
+      "path": "docs/showcase/05-operating-assistant.png",
+      "bytes": 484117,
+      "sha256": "b327b52860e23d175a820e5618c86e0297adcd457a1c44f39880c63949804885",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；合成产品展示，限文档使用"
+    },
+    {
+      "path": "docs/showcase/08-report-b-page-1.png",
+      "bytes": 232939,
+      "sha256": "6663a33991a8a45ee09c04b964adc9a6ff41c9e7bc578e21269030e314fc7a36",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；合成产品展示，限文档使用"
+    },
+    {
+      "path": "docs/showcase/09-report-b-page-2.png",
+      "bytes": 180269,
+      "sha256": "4fd4b349b8fc7aef6d0950bd18e7e42ee18191e16991aa31586e71d74223165a",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；合成产品展示，限文档使用"
+    },
+    {
+      "path": "docs/showcase/10-report-delivery.png",
+      "bytes": 559466,
+      "sha256": "c7e8307d381a42195cbb749d415b357b9e7ac6192dfd366b4aa6b672187b9f83",
+      "mode": "100644",
+      "decision": "V2 定稿原字节；合成产品展示，限文档使用"
+    },
+    {
+      "path": "index.html",
+      "bytes": 299,
+      "sha256": "9ceca4c52cec5d7a760583650d57f48a0a164ec7f354a89d9ad1dfd87f128b97",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 57686,
+      "sha256": "ea4868c3b02b97b5af83aa7623c01d7947d604f4118da2dd71d92cdf85e84c28",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1696,
+      "sha256": "e6f743a5fdda69d09e28b6b73f43ad761706a56c0d8c38bccfcc67c3f70a3e62",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "scripts/approved-assets.mjs",
+      "bytes": 2468,
+      "sha256": "9b3f23b5ae2e0aa59e7f3e7b9a1ff747deeacf5452530851a90e2fb892f0f0e6",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "scripts/assistant-browser.mjs",
+      "bytes": 8666,
+      "sha256": "ea3885f77f2f1645e3dc2abd9c9eb77aaf79667912bd82d6560acd1e7761bb41",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "scripts/assistant-proxy.ts",
+      "bytes": 6994,
+      "sha256": "9455cc244df6e5eb357df3793fcf65f94321eddc94d966bd286c643e9d096c09",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "scripts/browser-smoke.mjs",
+      "bytes": 15162,
+      "sha256": "5eeb32b8f10ef46b9bbdb52778c625119b46897add7cd58f3c40379b0f95c27f",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "scripts/build-atlas.mjs",
+      "bytes": 1367,
+      "sha256": "815f28f618180599270f8b685d1c7ba94fc765a8c5716d63a3486ce9bf3e3924",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "scripts/check-public.mjs",
+      "bytes": 11243,
+      "sha256": "f98dd05c8aba4b397b0fb5e1c3e89ab52177908b075c78ce77ba4e494ccbe3f7",
+      "mode": "100644",
+      "decision": "文档媒体精确路径及字节校验；保留来源与成品扫描"
+    },
+    {
+      "path": "scripts/control-overview-smoke.mjs",
+      "bytes": 10589,
+      "sha256": "a560fda1460ef862b42375762c3e3fe47fa1e8ece82454836ec063fed2c9e7e6",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "scripts/performance-check.mjs",
+      "bytes": 8384,
+      "sha256": "358dfcfccecbcad72dab65851e1d1708adbb583cf73c15ae7957772d9899c344",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "scripts/performance-model.ts",
+      "bytes": 1930,
+      "sha256": "64519170628549bb0dd986b14a61a66e79d2bf5056264184413faca60037c462",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "scripts/qr-matrix-build.ts",
+      "bytes": 1118,
+      "sha256": "e45c1621bad48e3df8e5dadfd1c930f234c56bf69999e1f9a1035a64334f6863",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "scripts/release-check.mjs",
+      "bytes": 5407,
+      "sha256": "bb17b39082b536fe20b37373aef3eae7d54ab3f177f92e63c0260bb8a3334ea8",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/assistant-analysis.ts",
+      "bytes": 37975,
+      "sha256": "df448f7530988f36b6611961feb6c5bc3e957ca3ec21f851dae89564937ed754",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/assistant-business.ts",
+      "bytes": 7014,
+      "sha256": "ce09a5b289a5c384d9cfb9cde39731e494f51756a8c15efdaecd2337537ca093",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/assistant-decision.ts",
+      "bytes": 25212,
+      "sha256": "f6dd907408bd521f003a7438471ffa009192f8d4d5ba36d573978d67bf43fe01",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/assistant-outbound.ts",
+      "bytes": 10891,
+      "sha256": "b6a2c5e6eaa81575b303731b9eeaf8ec1182324d5d362723e0777857885e51df",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/assistant-workflow.ts",
+      "bytes": 6446,
+      "sha256": "27656545808d4a3ab6272fafdee83b9a774acda1a8ebb20b0edcc72db477651c",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/atlas-tools.ts",
+      "bytes": 14233,
+      "sha256": "59362b2104e5f2b9bcc8f46a36dbf33bb309c4551073e06b97ed42ffa00a0a52",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/index.ts",
+      "bytes": 8182,
+      "sha256": "c8d1b403057281d6f069cdd7b181891b5f528537cdf05afb61e0fe95e81e6150",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/local-config.ts",
+      "bytes": 1324,
+      "sha256": "d3b4181dce8e7e14708329d5e4c229673d1df3e94d0ac7b3628c515ec58757c6",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/model-provider.ts",
+      "bytes": 12390,
+      "sha256": "03fd80fe9a7a01afbab5d8c598addac10441390d26395be5445f686d83732fd7",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/operating-report.ts",
+      "bytes": 20895,
+      "sha256": "df896281b9d0f9f93cbea82157304c263732c3e76c735a11c4c67a780a712ec8",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/report-reader.tsx",
+      "bytes": 4095,
+      "sha256": "be2a24228f1efc907675c50e5a1b42912f602fd69d9fa20151b0ecbbff463df0",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/report-share.ts",
+      "bytes": 7319,
+      "sha256": "5e5609f06b91fea2594635ad399699bd98ea30fac1afbea48add8f65427a0c4b",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/report-store.ts",
+      "bytes": 6446,
+      "sha256": "9f669b16037420b013adca4532f13331fb570a47bb7fcc031b4cec25e6e7b0af",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/requirements-macos-arm64-py312.txt",
+      "bytes": 173,
+      "sha256": "35d4485138d78a8cdcbbe5316ea4589e6fe9c88fa940f9872af8d83c02df4c76",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/requirements.txt",
+      "bytes": 19,
+      "sha256": "44ff0dc2f1e40311b8239e83146749ab9d9cee2a650e699f5464755d552ee20d",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/simbank.ts",
+      "bytes": 6790,
+      "sha256": "acf26f8daa9a559a9f9bc255f59a909b0b41702145d82b8070e3f40a922ce9c9",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/simbank_bridge.py",
+      "bytes": 12310,
+      "sha256": "958215cf911709b6ebb4fcc0c9023d7c37b2529534c46cc4b27aa523bf1e33e5",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "server/smoke.ts",
+      "bytes": 1078,
+      "sha256": "db4333cbff6a649dfba01951723d38adcbdc547c4be80b3dd6954db1db5701d4",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/art.tsx",
+      "bytes": 19599,
+      "sha256": "226bfc28521c7317523fcf5bd40dea6904c8c3c795988f2a06fba3f067186ccf",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/assets/brand/tech-finance.png",
+      "bytes": 1533683,
+      "sha256": "b5392324f5b0e3f5567d1fdbb78be8c37008776c6bb27f19ac139d2258c74e24",
+      "mode": "100644",
+      "decision": "R-BRAND"
+    },
+    {
+      "path": "src/assets/cosmos/deep-space-20261128.webp",
+      "bytes": 61160,
+      "sha256": "581875fe764c0a076d4e013895cf0ff10e6e82bb8d501609fe8ef109286290de",
+      "mode": "100644",
+      "decision": "R-DEEP"
+    },
+    {
+      "path": "src/assets/cosmos/mineral-20261128.webp",
+      "bytes": 25080,
+      "sha256": "77f3dbf2246c898d08c2149db93f06e302422338c3ac407937738e25faa89ce9",
+      "mode": "100644",
+      "decision": "R-MINERAL"
+    },
+    {
+      "path": "src/assets/cosmos/overview-planet-20261203.webp",
+      "bytes": 19156,
+      "sha256": "dcc67caf85d645c5f158f3e97b08c8c5cb4a527539f6c5b69fb59fe42b276246",
+      "mode": "100644",
+      "decision": "R-PLANET"
+    },
+    {
+      "path": "src/assets/cosmos/overview-sky-20261203.webp",
+      "bytes": 43272,
+      "sha256": "cc51c81f6c7854aa1eeb77197cfb9b87fc99d24f01f17a072cdb1eaf86cea289",
+      "mode": "100644",
+      "decision": "R-SKY"
+    },
+    {
+      "path": "src/assistant-cases.ts",
+      "bytes": 4742,
+      "sha256": "58eef29070412f0f5b69b23dc1965be037d89841641661d6f592b99ab2b3f776",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/assistant-contract.ts",
+      "bytes": 8615,
+      "sha256": "e32e53d9665b247a91a0a4bd40018182a4e7aafbf23e0210e4126f8bdd0dfc21",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/assistant-directory.ts",
+      "bytes": 5434,
+      "sha256": "f4661495990fc5835fd6196c51b068f0ba7e301fe8afeab87d0d119192806c58",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/assistant-local.ts",
+      "bytes": 251,
+      "sha256": "838a72c81b42f2a36342f12794ed61b14d639d097352bf94446a8ed62f236df4",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/assistant-results.tsx",
+      "bytes": 2452,
+      "sha256": "99004d1ee731137b56cb7ff1d2bdc9514a756ee0dbe9794470d2873f8cefb3d6",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/assistant.css",
+      "bytes": 9923,
+      "sha256": "b1de0ec9a99b83ae5c9fe4601eefaa1577e0a05a75cc437287fd1ffb2152a55c",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/band-material.css",
+      "bytes": 999,
+      "sha256": "d61af5d59547e157d569be66efee248caf4df4796599220691f75ae09308854c",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/band-material.ts",
+      "bytes": 2940,
+      "sha256": "04538f6382565a086e0a5ecbd056813f50486723409975833df706a3460e1686",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/blue-theme.css",
+      "bytes": 5638,
+      "sha256": "6198471f39dc14d2fff4252b5344f499fcbffd0a020157023cf32ce93846857e",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/business-detail.tsx",
+      "bytes": 3092,
+      "sha256": "62c8503ece099c9899b5d32c41163c344005992af72bdccaeb364a8956292d93",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/control-overview.css",
+      "bytes": 10118,
+      "sha256": "f8b371d3b83934085a5107778ef33960ebf5c521d309023da9c93fe748b7da55",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/control-overview.tsx",
+      "bytes": 7124,
+      "sha256": "54ba4074f96eecd6858ead902cc57d6ee36677d935a5a9068a1d8b995451ad94",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/cosmos.css",
+      "bytes": 3618,
+      "sha256": "efcc2f9c87baf9ec276ce1d7bbd94962db87ac834f98d35f96779ff2631ea6ef",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/customer-discovery.tsx",
+      "bytes": 6231,
+      "sha256": "8edd3863781121bb23c9142b239a8c420dad7fedf94838953b5a6527053ae6be",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/dense-arcs.ts",
+      "bytes": 7395,
+      "sha256": "7a03c7afd4db43dd7256a5ce25c3a41caf2cd930f36f8e08464fcf96fac52945",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/detail-focus.ts",
+      "bytes": 3252,
+      "sha256": "54884f31c20a26f89cf6f4eb0f9c4ebc069265116cc5f5ff1526558c4f023243",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/detail-panel.tsx",
+      "bytes": 3709,
+      "sha256": "0324a7f17b6aa145b5867752d08a564cfc6f4305a104ef36affba1fa6ce4762d",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/directory-focus.ts",
+      "bytes": 3811,
+      "sha256": "6fb1945e11847f3bbc2b767beed0d489b6840b75a05d3cd7858de086e8a7cc40",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/directory-identity.ts",
+      "bytes": 2290,
+      "sha256": "4c6df44f5f9c6a256ad85086289ed9c0b147016a6d019595c6e058d63add194f",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/directory.tsx",
+      "bytes": 7402,
+      "sha256": "dcdd25512067cf69017018eed6a55108d73cf95cc3d92d34b968ee4ac60ff61f",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/discovery-model.ts",
+      "bytes": 8958,
+      "sha256": "897b14d78b2bbec0e333aaa30014a47fafdc7aa8966a677834d35284ccf3e89e",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/display-labels.ts",
+      "bytes": 1333,
+      "sha256": "1fc93ee874903fcc617442fd69787e1739f5e2c41ab63fa0e50114a88c6ecdfd",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/dossier.tsx",
+      "bytes": 9640,
+      "sha256": "635d03ea66eda53cab2406eda3cdae8a5762fe393c5a7c1171a94629b7a63bb4",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/engine.ts",
+      "bytes": 463,
+      "sha256": "97e31c6c55cee143ebcf737dba4b083cef39404c9681fbdeb7cc8c573edb5612",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/functional-windows.css",
+      "bytes": 27711,
+      "sha256": "4be9fcffa4792f0885670e44a113d1d6ab99ed60df126884841819a715be0fdc",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/geography-control.tsx",
+      "bytes": 3027,
+      "sha256": "6f9d7e148e6f1a0d46d1b9fa524276f633924cd764f06f2d4bbd8283d26f7c9e",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/geography.ts",
+      "bytes": 4689,
+      "sha256": "01a76ddc6034ab0acbdd2b4f6f957a94659f751797b3212486f74906107cf84f",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/industry-control.tsx",
+      "bytes": 3090,
+      "sha256": "3ea85a6e27200d71ab0cae72f689c8465aa5f0252e0672563b0cc85876e91f37",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/industry.ts",
+      "bytes": 1731,
+      "sha256": "7739e7b011e43b53350580b3c1fb8f0970156ab24d41e29e7ebbc00787233cbd",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/label-layout.ts",
+      "bytes": 2369,
+      "sha256": "5832731717ff26f94dbf3906feb6d71851c0014d326210702c4566f3a7f8cf6c",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/layer-clearance.ts",
+      "bytes": 3156,
+      "sha256": "fd5f0635fd7ab0c5aa5671578cff2c5cb9190e0709ed1e1eb8d02adabff61859",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/layout.ts",
+      "bytes": 14199,
+      "sha256": "b90364cf30e6c65feaa193ed066eafd1a2cd38913194445a60928faa4abf0d17",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/main.tsx",
+      "bytes": 31840,
+      "sha256": "723fbae9fbc41cd24ce9300612385712dbb19a03e034d36c7cc2cc38dde3ff5d",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/micro-planets.css",
+      "bytes": 282,
+      "sha256": "d657819e1b3561e68a71c101e6b3f3cb4c5a6a204fce13401be593b0d907dfde",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/motion.ts",
+      "bytes": 10357,
+      "sha256": "1ba1bd613b318fc1357e3e3090089669ddf219a11afc85fc113a924c15bd98d3",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/navigation.ts",
+      "bytes": 12463,
+      "sha256": "8969266afc8c18ff8dc763ccac61dc8ced0bcbcbb30597a46d3a304d37081a23",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/opc-assistant.tsx",
+      "bytes": 20282,
+      "sha256": "679ee2ef838b9afeba4fd8f803a19a26d6dbc584462206aa449f81311cde23c2",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/orbit-clearance.ts",
+      "bytes": 15440,
+      "sha256": "d3f21fb3a78fc3317ce8a2b910ae16398a20a6e24c7f1640e8892640a1f40d60",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/overview-hifi.css",
+      "bytes": 6216,
+      "sha256": "10038128cb84a8f904c5617f05011bb9908036f59f642531765a0ae43e0f1886",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/overview-metrics.ts",
+      "bytes": 2945,
+      "sha256": "26ab24e732a03390bcf4b426a16f89f83a453d7bd45946f341f8dea9bb44c2a3",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/overview.ts",
+      "bytes": 6391,
+      "sha256": "ebf4b4ecbf9a59d3ce7506b1b97a3861f1dd0375d0062f89326fff235c6f03ce",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/payload.ts",
+      "bytes": 73,
+      "sha256": "3bb51b4fdf9a79b022fc5c74441b0781b8f58d1bfbc59caf5e346bc94bc31148",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/presentation.ts",
+      "bytes": 1617,
+      "sha256": "6d350216cb5fe23379abb684793e527f09740fbf06bb1d37c112ca7292ec90fe",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/preview.ts",
+      "bytes": 19874,
+      "sha256": "40924b9bd5c4ebd3404c1880032f2a1df1979904ef91c89d0f035e21919b12ed",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/report-delivery.ts",
+      "bytes": 5038,
+      "sha256": "af8e6f9edca58cccc73ebf5715e312e5bd69d1cc5f2729b564526b485d04fff0",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/report-pages.tsx",
+      "bytes": 2894,
+      "sha256": "5a97ec4395cdf97116c3977e590acf4471cace65cec69a876f518b920de9d59d",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/report-presentation.ts",
+      "bytes": 782,
+      "sha256": "ff55cd7ee5e447a264921dfe24cd6d0146250b3d9dea802134432255c3658b16",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/report-share-panel.tsx",
+      "bytes": 8565,
+      "sha256": "a2f57ea392df7735dd8fa00094743aa4f57e3b5e4144e8f2de6fe883b6986ce8",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/report-word.ts",
+      "bytes": 9103,
+      "sha256": "85831de63445838808b681759efb4691e614ffbfc80eaee3db222c3a7e7f93c6",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/research-index.ts",
+      "bytes": 649,
+      "sha256": "1f850991a1baf45f68a216a0067b865894e20f0febb92d41d1962c5060e04046",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/research-product-relations.ts",
+      "bytes": 157,
+      "sha256": "70795c8fa6f0493fb7a3c05ba26c65eb4428a78d5433b5ed76195e0f76e95a3f",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/scene-frame.ts",
+      "bytes": 1360,
+      "sha256": "36ca80a1dfc5fe0691ac808bfc7ee38a0ad5b6f45f69929aae87265d737254ac",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/schema.ts",
+      "bytes": 2921,
+      "sha256": "87629e05ec61f78622b1c9fbd7da931e964264438373aab912ef281e455494be",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/search.ts",
+      "bytes": 11179,
+      "sha256": "0857fdf068b4153c343e385f8ebb12806137d497c809b31f3d8655e54ef5b635",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/solid-panels.css",
+      "bytes": 6964,
+      "sha256": "132861d1f98068bb104534e6fe8fc605b1425967ff0bf211a8993792ebe3ff30",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/store.ts",
+      "bytes": 15344,
+      "sha256": "512d22aebd698a552ea6dd619c4962e058d672fa657b6d507969a8ac54bf60e4",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/style.css",
+      "bytes": 43421,
+      "sha256": "08dacd4e010fb04080708134f403d67df648a91d109e06a5a79188d8a9ed5dfc",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/tours.ts",
+      "bytes": 1305,
+      "sha256": "21e26a5ad0989234206d4f1427eb237e278cd7e900eb1a22f3c2169134bd537c",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "src/vite-env.d.ts",
+      "bytes": 38,
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "tests/assistant-workflow.test.ts",
+      "bytes": 38941,
+      "sha256": "042742099792fbc2d09981b9ba15113fa36fa75e5059da4ed2b89ecc472b494c",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "tests/build-assets.test.ts",
+      "bytes": 4123,
+      "sha256": "f9c85e218c0e00ebffcd8517dd8ac2ac0ca3a64839b9093d2bd97fd3a458741d",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "tests/control-overview.test.ts",
+      "bytes": 9727,
+      "sha256": "115072693182596f5cc1f97cd1d5dab1acbe54f04e14b988b828e3197e15f00f",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "tests/motion-performance.test.ts",
+      "bytes": 11450,
+      "sha256": "67ab95ea6cf61ab72c08fba60379cb5cb91d8e36415b8967aaac92254d2e3488",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "tests/public-data.test.ts",
+      "bytes": 4547,
+      "sha256": "49c5bb0a87fe69e124547db21426d53a6cd031e66870291db59cc5a8989c415d",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "tests/report-delivery.test.ts",
+      "bytes": 12370,
+      "sha256": "3ce37d90890e8b53a53c9cc5f229f9cfb9dd453b4331dc659674557d9a524375",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 307,
+      "sha256": "0dfd6932bc9fbc22c5280aac41668371ce70e19f3a5b67234fda9fb2cb4f2e76",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "tsconfig.server.json",
+      "bytes": 174,
+      "sha256": "4f778693efff0e759520e3bc1d90b8b8c998671c03f02dd1852318c54793d367",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    },
+    {
+      "path": "vite.config.ts",
+      "bytes": 1336,
+      "sha256": "6d4484ecae6231fe3e022d5ba98a82439d7d31cc07169547439507543442c73a",
+      "mode": "100644",
+      "decision": "已审原创程序、合法依赖或独立合成资料"
+    }
+  ],
+  "rights": [
+    {
+      "id": "R-DATA",
+      "status": "CLOSED_BY_EXCLUSION",
+      "evidence": "默认独立合成资料，排除实际数据库与可恢复载体"
+    },
+    {
+      "id": "R-CASES",
+      "status": "CLOSED_BY_EXCLUSION",
+      "evidence": "三个独立虚构场景，新版本和 ID；原预填及报告不随产品"
+    },
+    {
+      "id": "R-PERSON",
+      "status": "CLOSED_BY_EXCLUSION",
+      "evidence": "社区导览和所有关联改用合成身份"
+    },
+    {
+      "id": "R-BRAND",
+      "asset": "src/assets/brand/tech-finance.png",
+      "sha256": "b5392324f5b0e3f5567d1fdbb78be8c37008776c6bb27f19ac139d2258c74e24",
+      "status": "APPROVED_FOR_PUBLIC",
+      "evidence": "业主 2026-12-07 逐项清单授权；Atlas 源、成品内嵌、项目公开展示及随软件再分发。无商标或机构背书授权。"
+    },
+    {
+      "id": "R-DEEP",
+      "asset": "src/assets/cosmos/deep-space-20261128.webp",
+      "sha256": "581875fe764c0a076d4e013895cf0ff10e6e82bb8d501609fe8ef109286290de",
+      "status": "APPROVED_FOR_PUBLIC",
+      "evidence": "业主 2026-12-07 逐项清单授权；Atlas 源、成品内嵌、项目公开展示及随软件再分发。无商标或机构背书授权。"
+    },
+    {
+      "id": "R-MINERAL",
+      "asset": "src/assets/cosmos/mineral-20261128.webp",
+      "sha256": "77f3dbf2246c898d08c2149db93f06e302422338c3ac407937738e25faa89ce9",
+      "status": "APPROVED_FOR_PUBLIC",
+      "evidence": "业主 2026-12-07 逐项清单授权；Atlas 源、成品内嵌、项目公开展示及随软件再分发。无商标或机构背书授权。"
+    },
+    {
+      "id": "R-SKY",
+      "asset": "src/assets/cosmos/overview-sky-20261203.webp",
+      "sha256": "cc51c81f6c7854aa1eeb77197cfb9b87fc99d24f01f17a072cdb1eaf86cea289",
+      "status": "APPROVED_FOR_PUBLIC",
+      "evidence": "业主 2026-12-07 逐项清单授权；Atlas 源、成品内嵌、项目公开展示及随软件再分发。无商标或机构背书授权。"
+    },
+    {
+      "id": "R-PLANET",
+      "asset": "src/assets/cosmos/overview-planet-20261203.webp",
+      "sha256": "dcc67caf85d645c5f158f3e97b08c8c5cb4a527539f6c5b69fb59fe42b276246",
+      "status": "APPROVED_FOR_PUBLIC",
+      "evidence": "业主 2026-12-07 逐项清单授权；Atlas 源、成品内嵌、项目公开展示及随软件再分发。无商标或机构背书授权。"
+    },
+    {
+      "id": "R-V2-TEXT-DIAGRAMS",
+      "status": "APPROVED_FOR_PUBLIC",
+      "evidence": "业主定稿并授权工程落地；八份文档和八个 SVG 限已确认的公开专业方法与功能表述。"
+    },
+    {
+      "id": "R-V2-SHOWCASE-SEVEN",
+      "status": "APPROVED_FOR_PUBLIC",
+      "evidence": "业主确认七图原字节；独立合成展示、Atlas 原创视觉、演示二维码；仅文档展示。"
+    },
+    {
+      "id": "R-SHOWCASE-MAP",
+      "asset": "docs/showcase/01-overview.png",
+      "status": "BLOCKED_PENDING_RIGHTS",
+      "evidence": "9C-1 独立 Private 预发行不上传总览首图。原 V2 首图仅在获准本机原样保全。正式发行前需单独核对这张首图的公开依据并完成入库。"
+    }
+  ],
+  "artifacts": {
+    "offline": {
+      "path": "index.html",
+      "bytes": 2738430,
+      "sha256": "64bd880fd1c80101024296b7e325ba76a2a803dd19edc344f4b34231f80080da",
+      "mode": "100644"
+    },
+    "local": {
+      "path": "index.html",
+      "bytes": 2741197,
+      "sha256": "1e337db2348504278132cfa351006a33f3971dd331da8eca3de647057a5546df",
+      "mode": "100644"
+    }
+  }
+}

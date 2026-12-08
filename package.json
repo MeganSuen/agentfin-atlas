@@ -1,0 +1,45 @@
+{
+  "name": "agentfin-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A local atlas for banking industry research and technology-company client development",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "check": "tsc --noEmit && node scripts/check-public.mjs",
+    "check:release": "node scripts/release-check.mjs",
+    "check:candidate": "node scripts/release-check.mjs --candidate",
+    "test": "node --import tsx --test --test-skip-pattern=\"\\[SimBank\\]\" tests/*.test.ts",
+    "test:browser": "node scripts/browser-smoke.mjs",
+    "build": "npm run check && npm test && node scripts/build-atlas.mjs",
+    "preview": "vite preview",
+    "build:data": "node scripts/build-atlas.mjs --local-data",
+    "assistant:dev": "node --import tsx server/index.ts",
+    "assistant:check": "tsc -p tsconfig.server.json",
+    "assistant:test": "node --import tsx --test tests/assistant-workflow.test.ts",
+    "assistant:smoke": "node --import tsx server/smoke.ts",
+    "test:integration": "node --import tsx --test --test-name-pattern=\"\\[SimBank\\]\" tests/assistant-workflow.test.ts",
+    "build:local": "npm run build -- --mode atlas-local",
+    "start": "vite preview --mode atlas-local"
+  },
+  "dependencies": {
+    "fflate": "0.8.3",
+    "qrcode-generator": "1.4.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.19.4",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vite-plugin-singlefile": "^2.3.0"
+  },
+  "license": "Apache-2.0"
+}

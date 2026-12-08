@@ -1,0 +1,49 @@
+/* Atmospheric ocean / ice blue. Color only; no layout or typography changes.
+   The logo, title, overview totals and three tour controls are intentionally
+   outside these selectors. Paper report content also keeps its original ink. */
+.v33{background:#061b37}
+.v33 .scene-caption>text:first-child{fill:#e4f2ff}
+.v33 .scene-caption .scene-subcaption{fill:#aacbea}
+.v33 :is(.directory.panel,.business-card.panel),.assistant-report-view{
+ --blue-face:linear-gradient(112deg,#c0dfff20,transparent 38%,#c0dcf50c 78%,transparent),linear-gradient(180deg,#37678f,#214c76 26%,#14395f 77%,#0b2949);
+ --blue-hover:linear-gradient(112deg,#cde7ff28,transparent 50%),linear-gradient(180deg,#477da7,#2a5b87 29%,#1c426c);
+ --blue-pressed:linear-gradient(180deg,#092847,#1c456d);
+ --blue-edge:#8ebbe0;--blue-edge-top:#c0def3;--blue-type:#e8f5ff;
+}
+
+/* Solid work surfaces remain opaque; hue follows the same blue environment. */
+.v33 .directory.panel,.v33 .business-card.panel{background-color:#0b294b;background-image:linear-gradient(112deg,#d3ebff09,transparent 28%,transparent 65%,#aacfee08 82%,transparent),linear-gradient(180deg,#153b60,#0a2749 150px);border-color:#608eb6;border-top-color:#b3d8f3;border-left-color:#88b4d8;border-right-color:#31577e;border-bottom-color:#23486c;color:#e0effc;scrollbar-color:#6295c0 #092544}
+.v33 .directory.panel .panel-head{background:linear-gradient(108deg,#acd7ff19,transparent 52%,#c6e0f20b);box-shadow:0 1px #8ebde45c,inset 0 1px #d4eaff1c}
+.v33 .directory.panel .panel-head h2,.v33 .business-card.panel .card-copy h2{color:#e9f6ff}
+.v33 .business-card.panel .card-copy>.overline{color:#b5d5ef;background:linear-gradient(100deg,#a3d6ff12,transparent 78%)}
+.v33 .business-card.panel .card-section{border-top-color:#7daed645}
+.v33 .business-card.panel .card-section h3{color:#b5d7ef}
+.v33 .business-card.panel .source-drawer{background:#092644;border-top-color:#81b0d463}
+.v33 .business-card.panel .source-drawer article,.v33 .business-card.panel article{border-top-color:#709bc43d}
+.v33 .directory.panel .directory-row,.v33 .directory.panel .discovery-row{border-top-color:#7aa9d34d}
+.v33 .directory.panel .directory-row:hover{background:linear-gradient(100deg,#28578499,#173e6547)!important}
+.v33 .directory.panel .directory-row strong,.v33 .directory.panel .discovery-row h3{color:#e2f2ff}
+.v33 .directory.panel .directory-row p,.v33 .directory.panel .discovery-row p{color:#bfd8ed}
+.v33 .directory.panel .directory-row .location-basis,.v33 .directory.panel .discovery-location,.v33 .directory.panel .filter-count,.v33 .directory.panel .directory-pagination{color:#aacde9}
+.v33 .directory.panel :is(input,select,.geo-trigger),.v33 .business-card.panel .assistant-inputs :is(select,textarea,input:not([type=radio]):not([type=checkbox])){background:#082341;color:#e5f3ff;border-color:#77a6d17a}
+.v33 .directory.panel select option,.v33 .business-card.panel .assistant-inputs select option{background:#0c2c4e;color:#e8f5ff}
+.v33 .directory.panel :is(.geo-popup,.industry-popup){background:#0d2e53;border-color:#7ca9ce;border-top-color:#b4d8f0}
+.v33 .directory.panel :is(.geo-popup-head,.industry-popup-head){background:#173e63;border-bottom-color:#81add05c;color:#d1e8fa}
+.v33 .directory.panel .geo-tree-row:hover{background:#25517c}
+.v33 :is(.directory.panel,.business-card.panel) a{color:#b1deff}
+
+/* Shared blue enamel on the existing physical controls. No new buttons. */
+.v33 .top-tools>button,
+.v33 .directory.panel :is(.panel-head>button,.entry-tabs>button,.directory-pagination>button,.discovery-row-heading>button,.geo-popup-head>button,.industry-popup-head>button),
+.v33 .business-card.panel :is(.card-close,.assistant-examples>button,.card-copy>button,.card-section button,.source-drawer button,button[data-product-ref],button[data-business-ref],button[data-owner-ref]){background:var(--blue-face);border-color:var(--blue-edge);border-top-color:var(--blue-edge-top);border-bottom-color:#092447;color:var(--blue-type)}
+.v33 .directory.panel :is(.panel-head>button,.entry-tabs>button,.directory-pagination>button,.discovery-row-heading>button,.geo-popup-head>button,.industry-popup-head>button):hover:not(:disabled),
+.v33 .business-card.panel :is(.card-close,.assistant-examples>button,.card-copy>button,.card-section button,.source-drawer button,button[data-product-ref],button[data-business-ref],button[data-owner-ref]):hover:not(:disabled){background:var(--blue-hover);border-color:#badcf4;color:#f2faff}
+.v33 .directory.panel :is(.panel-head>button,.entry-tabs>button,.directory-pagination>button,.discovery-row-heading>button,.geo-popup-head>button,.industry-popup-head>button):active:not(:disabled),
+.v33 .business-card.panel :is(.card-close,.assistant-examples>button,.card-copy>button,.card-section button,.source-drawer button,button[data-product-ref],button[data-business-ref],button[data-owner-ref]):active:not(:disabled){background:var(--blue-pressed)}
+.v33 .directory.panel .entry-tabs>button[aria-pressed=true]{background:linear-gradient(180deg,#437ba7,#28537f);border-color:#b7d9f3}
+.v33 :is(.directory.panel,.business-card.panel) button:disabled{background:#173653;border-color:#51799c;color:#99b7d1}
+.assistant-report-view{background-color:#071e3b;background-image:linear-gradient(112deg,#b8dcff08,transparent 42%),linear-gradient(180deg,#153d62,#071e3b 160px)}
+.assistant-report-view .demo-report-close{background:var(--blue-face)!important;border-color:#a0cae9}
+.assistant-report-view .demo-report-close:hover{background:var(--blue-hover)!important}
+.assistant-report-view .demo-report-close:active{background:var(--blue-pressed)!important}
+.v33 .image-lightbox{background:#071e3b}
