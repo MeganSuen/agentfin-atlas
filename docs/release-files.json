@@ -54,7 +54,7 @@
     {
       "path": "assets/documentation-media.json",
       "bytes": 3842,
-      "sha256": "0dd6937a7600aeee64dbe68ea4c0e6997b76558ae2f5f2ce7571d3093d8cd394",
+      "sha256": "23e7cee663c69c5f9c942b77b6f9dded2e17a984d7ce12e62b3dc0087c164025",
       "mode": "100644",
       "decision": "展示资产路径、媒体类型、字节数、SHA-256"
     },
@@ -254,8 +254,8 @@
     },
     {
       "path": "docs/showcase/01-overview.png",
-      "bytes": 2035361,
-      "sha256": "f62b735a789970d02e64330766912b6fa09eae5961546d44f5412462f63f57a7",
+      "bytes": 2034832,
+      "sha256": "bd93f16648bd43e246113be780f6469544246eacd8c472e014f2daa1c22d21c8",
       "mode": "100644",
       "decision": "原 V2 构图与业主原创授权地图的 README 首图。"
     },
@@ -1117,7 +1117,7 @@
       "asset": "docs/showcase/01-overview.png",
       "status": "APPROVED_FOR_PUBLIC",
       "evidence": "2026-12-08 业主提供原创中国地图并明确允许用于开源仓库 README 首图。本授权适用于此新合成总览 PNG。地图源图及透明工作图留本机，原 V2 含图首图未上传。",
-      "sha256": "f62b735a789970d02e64330766912b6fa09eae5961546d44f5412462f63f57a7",
+      "sha256": "bd93f16648bd43e246113be780f6469544246eacd8c472e014f2daa1c22d21c8",
       "sourceAssetSHA256": "c4add33b700fc66f3e066e971ae73b83b99a3889b578ab27ae58ab6d9c33e90b"
     },
     {
